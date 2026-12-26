@@ -1,0 +1,7791 @@
+{
+  "meta": {
+    "version": "4.0",
+    "fecha": "2026-12-25",
+    "cliente": "Club Atletico Velez Sarsfield",
+    "coords": {
+      "lat": -34.6375,
+      "lon": -58.5215
+    },
+    "historial_global": [
+      {
+        "semana": "S-5",
+        "score": 65,
+        "sem": "amarillo"
+      },
+      {
+        "semana": "S-4",
+        "score": 68,
+        "sem": "amarillo"
+      },
+      {
+        "semana": "S-3",
+        "score": 72,
+        "sem": "amarillo"
+      },
+      {
+        "semana": "S-2",
+        "score": 69,
+        "sem": "amarillo"
+      },
+      {
+        "semana": "S-1",
+        "score": 71,
+        "sem": "amarillo"
+      },
+      {
+        "semana": "HOY",
+        "score": 70,
+        "sem": "amarillo"
+      }
+    ],
+    "semana": "2026-12-21"
+  },
+  "updated_at": "2026-12-26T11:34:05Z",
+  "weather_live": {
+    "timestamp": "2026-12-25T12:00:44",
+    "fuentes": [
+      "nasa-power",
+      "soilgrids",
+      "open-meteo-hourly"
+    ],
+    "et0_mm_dia": 12.06,
+    "et0_fuente": "nasa+penman-monteith",
+    "et0_semana_mm": 84.4,
+    "precipitacion_semana_mm": 21.9,
+    "deficit_hidrico_mm": 62.5,
+    "deficit_hidrico": true,
+    "litros_m2_semana": 62.5,
+    "riego_min_sector": 187,
+    "riego_min_fuente": "estimado",
+    "hora_riego_optima": "06:00",
+    "dia_riego_offset": 0,
+    "hora_riego_alternativa": "19:00",
+    "hora_corte_optima": "06:00",
+    "humedad_suelo_pct": 31.0,
+    "humedad_suelo_estado": "normal",
+    "humedad_subsuperficial_pct": 31.0,
+    "humedad_9cm_pct": 31.0,
+    "temp_suelo_0cm": 26.3,
+    "temp_suelo_6cm": 27.0,
+    "temp_suelo_18cm": 28.1,
+    "suelo_tipo": "Suelo pesado",
+    "suelo_clay_pct": 32,
+    "suelo_sand_pct": 28,
+    "suelo_whc_mm": 42,
+    "gdd_acumulado_7d": 81.7,
+    "gdd_rate_diario": 16.3,
+    "dias_proximo_corte": 3,
+    "gndvi_por_cancha": {
+      "fuente": "sentinel-2-l2a · Planetary Computer · 2026-12-13 · nub 52%",
+      "fecha_imagen": "2026-12-13",
+      "nubosidad_pct": 52.2,
+      "canchas": {
+        "1fa": {
+          "ndvi": 0.283,
+          "gndvi": 0.263,
+          "n_status": "grave",
+          "n_rec": "Fertilizar URGENTE — deficiencia N grave",
+          "ndvi_2d": [
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ]
+          ],
+          "coverage_pct": 100.0,
+          "prithvi_confidence": 0.3,
+          "prithvi_flag": "temporada_inconsistente"
+        },
+        "2fa": {
+          "ndvi": 0.254,
+          "gndvi": 0.236,
+          "n_status": "grave",
+          "n_rec": "Fertilizar URGENTE — deficiencia N grave",
+          "ndvi_2d": [
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ]
+          ],
+          "coverage_pct": 100.0,
+          "prithvi_confidence": 0.3,
+          "prithvi_flag": "temporada_inconsistente"
+        },
+        "3fa": {
+          "ndvi": 0.286,
+          "gndvi": 0.266,
+          "n_status": "grave",
+          "n_rec": "Fertilizar URGENTE — deficiencia N grave",
+          "ndvi_2d": [
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ]
+          ],
+          "coverage_pct": 100.0,
+          "prithvi_confidence": 0.3,
+          "prithvi_flag": "temporada_inconsistente"
+        },
+        "4fa": {
+          "ndvi": 0.303,
+          "gndvi": 0.282,
+          "n_status": "grave",
+          "n_rec": "Fertilizar URGENTE — deficiencia N grave",
+          "ndvi_2d": [
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ]
+          ],
+          "coverage_pct": 100.0,
+          "prithvi_confidence": 0.3,
+          "prithvi_flag": "temporada_inconsistente"
+        },
+        "5fa": {
+          "ndvi": 0.318,
+          "gndvi": 0.296,
+          "n_status": "grave",
+          "n_rec": "Fertilizar URGENTE — deficiencia N grave",
+          "ndvi_2d": [
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ]
+          ],
+          "coverage_pct": 100.0,
+          "prithvi_confidence": 0.3,
+          "prithvi_flag": "temporada_inconsistente"
+        },
+        "6fa": {
+          "ndvi": 0.334,
+          "gndvi": 0.311,
+          "n_status": "bajo",
+          "n_rec": "Fertilizar esta semana — déficit N moderado",
+          "ndvi_2d": [
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ]
+          ],
+          "coverage_pct": 100.0,
+          "prithvi_confidence": 0.3,
+          "prithvi_flag": "temporada_inconsistente"
+        },
+        "7fa": {
+          "ndvi": 0.422,
+          "gndvi": 0.392,
+          "n_status": "borderline",
+          "n_rec": "Fertilización preventiva recomendable",
+          "ndvi_2d": [
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ]
+          ],
+          "coverage_pct": 100.0,
+          "prithvi_confidence": 0.3,
+          "prithvi_flag": "temporada_inconsistente"
+        },
+        "8fa": {
+          "ndvi": 0.437,
+          "gndvi": 0.406,
+          "n_status": "borderline",
+          "n_rec": "Fertilización preventiva recomendable",
+          "ndvi_2d": [
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ]
+          ],
+          "coverage_pct": 100.0,
+          "prithvi_confidence": 0.3,
+          "prithvi_flag": "temporada_inconsistente"
+        },
+        "9fa": {
+          "ndvi": 0.428,
+          "gndvi": 0.398,
+          "n_status": "borderline",
+          "n_rec": "Fertilización preventiva recomendable",
+          "ndvi_2d": [
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ]
+          ],
+          "coverage_pct": 100.0,
+          "prithvi_confidence": 0.3,
+          "prithvi_flag": "temporada_inconsistente"
+        },
+        "10fa": {
+          "ndvi": 0.463,
+          "gndvi": 0.431,
+          "n_status": "borderline",
+          "n_rec": "Fertilización preventiva recomendable",
+          "ndvi_2d": [
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ]
+          ],
+          "coverage_pct": 100.0,
+          "prithvi_confidence": 0.55,
+          "prithvi_flag": "espectro_atipico"
+        },
+        "1fp": {
+          "ndvi": 0.295,
+          "gndvi": 0.274,
+          "n_status": "grave",
+          "n_rec": "Fertilizar URGENTE — deficiencia N grave",
+          "ndvi_2d": [
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ]
+          ],
+          "coverage_pct": 100.0,
+          "prithvi_confidence": 0.3,
+          "prithvi_flag": "temporada_inconsistente"
+        },
+        "2fp": {
+          "ndvi": 0.242,
+          "gndvi": 0.225,
+          "n_status": "grave",
+          "n_rec": "Fertilizar URGENTE — deficiencia N grave",
+          "ndvi_2d": [
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ]
+          ],
+          "coverage_pct": 100.0,
+          "prithvi_confidence": 0.3,
+          "prithvi_flag": "temporada_inconsistente"
+        },
+        "amalfitani": {
+          "ndvi": 0.168,
+          "gndvi": 0.141,
+          "n_status": "grave",
+          "n_rec": "Fertilizar URGENTE — deficiencia N grave",
+          "ndvi_2d": [
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0343017578125,
+              0.1566162109375,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.08953857421875,
+              0.388427734375,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.26025390625,
+              0.431640625,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0032958984375,
+              0.1365966796875,
+              0.339111328125,
+              0.3330078125,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.10821533203125,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "gndvi_2d": [
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0191802978515625,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.104736328125,
+              0.22216796875,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0233001708984375,
+              0.2342529296875,
+              0.28662109375,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.042022705078125,
+              0.07843017578125,
+              0.2415771484375,
+              0.211181640625,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.091552734375,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "coverage_pct": 100.0,
+          "bsi": 0.047,
+          "ndwi": -0.026,
+          "evi2": 0.093,
+          "ndre": 0.085,
+          "ccci": 0.506,
+          "ndre_2d": [
+            [
+              0.0,
+              0.269287109375,
+              0.09295654296875,
+              0.11431884765625,
+              0.039276123046875,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.38330078125,
+              0.24267578125,
+              0.06414794921875,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.43603515625,
+              0.034759521484375,
+              0.0,
+              0.0,
+              0.0,
+              0.2047119140625,
+              0.09661865234375
+            ],
+            [
+              0.0,
+              0.46923828125,
+              0.193359375,
+              0.0,
+              0.0,
+              0.0,
+              0.1822509765625,
+              0.0
+            ],
+            [
+              0.0,
+              0.11798095703125,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.08648681640625,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.047882080078125,
+              0.1812744140625,
+              0.0,
+              0.0,
+              0.0,
+              0.12115478515625,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.485595703125,
+              0.2193603515625
+            ],
+            [
+              0.0,
+              0.02850341796875,
+              0.08978271484375,
+              0.013214111328125,
+              0.158935546875,
+              0.395751953125,
+              0.4365234375,
+              0.168701171875
+            ],
+            [
+              0.0,
+              0.08331298828125,
+              0.0,
+              0.0,
+              0.235595703125,
+              0.336669921875,
+              0.4296875,
+              0.30517578125
+            ],
+            [
+              0.0267791748046875,
+              0.0,
+              0.0,
+              0.136962890625,
+              0.349853515625,
+              0.382080078125,
+              0.08355712890625,
+              0.2159423828125
+            ],
+            [
+              0.1480712890625,
+              0.0,
+              0.0031948089599609375,
+              0.04730224609375,
+              0.107666015625,
+              0.1754150390625,
+              0.0,
+              0.1561279296875
+            ]
+          ],
+          "prithvi_confidence": 0.3,
+          "prithvi_flag": "temporada_inconsistente"
+        },
+        "poli_f11": {
+          "ndvi": 0.259,
+          "gndvi": 0.241,
+          "n_status": "grave",
+          "n_rec": "Fertilizar URGENTE — deficiencia N grave",
+          "ndvi_2d": [
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ]
+          ],
+          "coverage_pct": 100.0,
+          "prithvi_confidence": 0.3,
+          "prithvi_flag": "temporada_inconsistente"
+        },
+        "poli_f8a": {
+          "ndvi": 0.201,
+          "gndvi": 0.147,
+          "n_status": "grave",
+          "n_rec": "Fertilizar URGENTE — deficiencia N grave",
+          "ndvi_2d": [
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ]
+          ],
+          "gndvi_2d": [
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ]
+          ],
+          "coverage_pct": 100.0,
+          "bsi": 0.059,
+          "ndwi": -0.044,
+          "evi2": 0.081,
+          "ndre": 0.064,
+          "ccci": 0.3184,
+          "ndre_2d": [
+            [
+              0.0,
+              0.02899169921875,
+              0.0,
+              0.0,
+              0.0,
+              0.031585693359375,
+              0.05718994140625,
+              0.1778564453125
+            ],
+            [
+              0.0,
+              0.084228515625,
+              0.042633056640625,
+              0.0,
+              0.0,
+              0.003353118896484375,
+              0.07305908203125,
+              0.0357666015625
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ]
+          ],
+          "prithvi_confidence": 0.3,
+          "prithvi_flag": "temporada_inconsistente"
+        },
+        "poli_f8b": {
+          "ndvi": 0.253,
+          "gndvi": 0.235,
+          "n_status": "grave",
+          "n_rec": "Fertilizar URGENTE — deficiencia N grave",
+          "ndvi_2d": [
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ]
+          ],
+          "coverage_pct": 100.0,
+          "prithvi_confidence": 0.3,
+          "prithvi_flag": "temporada_inconsistente"
+        },
+        "poli_hockey": {
+          "ndvi": 0.178,
+          "gndvi": 0.222,
+          "n_status": "grave",
+          "n_rec": "Fertilizar URGENTE — deficiencia N grave",
+          "ndvi_2d": [
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0210113525390625,
+              0.10205078125,
+              0.0,
+              0.0,
+              0.0,
+              0.12188720703125,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.253662109375,
+              0.0,
+              0.0,
+              0.0,
+              0.105712890625,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.005001068115234375,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0516357421875,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "gndvi_2d": [
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.012939453125,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.05255126953125,
+              0.0273590087890625,
+              0.0,
+              0.0,
+              0.0,
+              0.11279296875,
+              0.015350341796875,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.1939697265625,
+              0.0,
+              0.0,
+              0.063720703125,
+              0.12744140625,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.04339599609375,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.07244873046875,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.03448486328125,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "coverage_pct": 100.0,
+          "bsi": 0.063,
+          "ndwi": -0.038,
+          "evi2": 0.137,
+          "ndre": 0.096,
+          "ccci": 0.5393,
+          "ndre_2d": [
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.1729736328125,
+              0.0,
+              0.02099609375,
+              0.0,
+              0.1207275390625,
+              0.0019025802612304688
+            ],
+            [
+              0.07891845703125,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0005044937133789062,
+              0.0,
+              0.0,
+              0.0,
+              0.288330078125,
+              0.0
+            ],
+            [
+              0.1627197265625,
+              0.051055908203125,
+              0.0,
+              0.0,
+              0.0,
+              0.2169189453125,
+              0.0,
+              0.0,
+              0.0,
+              0.2423095703125,
+              0.0
+            ],
+            [
+              0.253173828125,
+              0.2900390625,
+              0.029541015625,
+              0.0,
+              0.05560302734375,
+              0.40966796875,
+              0.39404296875,
+              0.434326171875,
+              0.02777099609375,
+              0.0,
+              0.0
+            ],
+            [
+              0.253173828125,
+              0.35888671875,
+              0.153564453125,
+              0.05584716796875,
+              0.33154296875,
+              0.39453125,
+              0.1285400390625,
+              0.763671875,
+              0.10174560546875,
+              0.0,
+              0.0
+            ],
+            [
+              0.1973876953125,
+              0.2110595703125,
+              0.02496337890625,
+              0.16455078125,
+              0.287109375,
+              0.359619140625,
+              0.0,
+              0.41259765625,
+              0.172119140625,
+              0.0,
+              0.0
+            ],
+            [
+              0.31201171875,
+              0.2288818359375,
+              0.04351806640625,
+              0.0,
+              0.154296875,
+              0.2147216796875,
+              0.014495849609375,
+              0.1575927734375,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.11968994140625,
+              0.0,
+              0.03350830078125,
+              0.08795166015625,
+              0.205810546875,
+              0.26611328125,
+              0.2344970703125,
+              0.265380859375,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "prithvi_confidence": 0.3,
+          "prithvi_flag": "temporada_inconsistente"
+        }
+      },
+      "prithvi_enriquecido": true
+    },
+    "riesgo_fungosis": {
+      "nivel": "alto",
+      "horas_favorables_48h": 22,
+      "horas_brown_patch_48h": 16,
+      "descripcion": "ALTO: 22h Dollar Spot · 16h Brown Patch (48h)",
+      "accion_recomendada": "Aplicar fungicida preventivo HOY",
+      "canchas_en_riesgo": [
+        "amalfitani",
+        "1fa",
+        "2fa",
+        "3fa",
+        "4fa",
+        "5fa",
+        "6fa",
+        "7fa",
+        "8fa",
+        "9fa",
+        "10fa",
+        "1fp",
+        "2fp",
+        "poli_f11",
+        "poli_f8a",
+        "poli_f8b",
+        "poli_hockey"
+      ],
+      "enfermedad": "Dollar Spot + Brown Patch"
+    },
+    "ecostress": {
+      "disponible": false,
+      "fuente": "Landsat TIRS 100m (fallback)",
+      "mensaje": "Sin imagen ECOSTRESS últimos 7 días — Landsat activo como fallback"
+    },
+    "smap": {
+      "disponible": true,
+      "producto": "SPL3SMP_E",
+      "fecha": "2026-12-23",
+      "mensaje": "SMAP SPL3SMP_E disponible: 2026-12-23",
+      "nota": "Valor exacto requiere Earthdata auth — Open-Meteo como proxy"
+    },
+    "sar_disponible": true,
+    "sar_mensaje": "Van Genuchten activo (SM proxy)",
+    "costo_agua_ars": 350000,
+    "lluvia_48h_mm": 23.9,
+    "lluvia_max_1h_mm": 8.6,
+    "era5_sm_0_7cm": 0.3098,
+    "era5_sm_7_28cm": 0.0373,
+    "era5_sm_28_100cm": 0.3647,
+    "era5_sm_100_289cm": 0.313,
+    "riesgo_dollar_spot_pct": 29.8,
+    "soil_moisture_sar": 0.3888,
+    "matric_potential_cm": 5.11
+  },
+  "sectores": {
+    "estadio": {
+      "nombre": "Estadio J. Amalfitani",
+      "score": 78,
+      "score_prev": 74,
+      "sem": "amarillo",
+      "detalle": "NDVI cubierta: 0.61 · InSAR: 0.22 mm"
+    },
+    "agro": {
+      "nombre": "Área Agronómica",
+      "score": 82,
+      "score_prev": 80,
+      "sem": "amarillo",
+      "detalle": "NDVI campo norte: 0.58 · riego activo"
+    },
+    "solar": {
+      "nombre": "Sistema Solar",
+      "score": 71,
+      "score_prev": 75,
+      "sem": "amarillo",
+      "detalle": "Eficiencia: 71% · 13 paneles en falla",
+      "eficiencia_pct_pvlib": 96.2,
+      "eficiencia_pct": 96.2,
+      "ghi_kwh_m2_real": 27.443,
+      "t_cell_estimada": 294.2,
+      "pr_pvlib": 0.962
+    },
+    "canchero": {
+      "nombre": "Villa Olímpica",
+      "score": 71,
+      "score_prev": 63,
+      "sem": "verde",
+      "detalle": "4FA: fungicida urgente · NDVI: 0.31",
+      "canchas": [
+        {
+          "id": "1fa",
+          "nombre": "1FA",
+          "score": 48,
+          "score_prev": 35,
+          "sem": "rojo",
+          "ndvi": 0.448,
+          "ndvi_prev": 0.283,
+          "detalle": "NDVI 0.45 · Cancha al límite — necesita descanso · 120 pers · 12.5h",
+          "prescripcion_operativa": "Cancha 1FA: Riego de 8mm antes de las 06:00 — deficit hidrico 62.5mm, ET0=12.1mm/dia",
+          "ndvi_historial": [
+            0.327,
+            0.599,
+            0.413,
+            0.283,
+            0.448
+          ],
+          "estado_detectado": "normal",
+          "zonas_estres": {
+            "nodos": [
+              {
+                "x": 0.25,
+                "y": 0.15,
+                "stress": 0.4643,
+                "zona": "Banda Izquierda Norte"
+              },
+              {
+                "x": 0.75,
+                "y": 0.15,
+                "stress": 0.4643,
+                "zona": "Banda Derecha Norte"
+              },
+              {
+                "x": 0.25,
+                "y": 0.5,
+                "stress": 0.5847,
+                "zona": "Pasillo Central Norte"
+              },
+              {
+                "x": 0.75,
+                "y": 0.5,
+                "stress": 0.5503,
+                "zona": "Pasillo Central Sur"
+              },
+              {
+                "x": 0.25,
+                "y": 0.85,
+                "stress": 0.5159,
+                "zona": "Banda Izquierda Sur"
+              },
+              {
+                "x": 0.75,
+                "y": 0.85,
+                "stress": 0.5159,
+                "zona": "Banda Derecha Sur"
+              }
+            ],
+            "zona_critica": "Normal",
+            "prioridad": 1,
+            "stress_max": 0.5847
+          },
+          "ndre": 0.322,
+          "ccci": 0.7188,
+          "pct_baja_ndvi": 37,
+          "focos_reales": [
+            {
+              "x": 0.88,
+              "y": 0.5,
+              "ndvi": 0.129
+            },
+            {
+              "x": 0.35,
+              "y": 0.17,
+              "ndvi": 0.132
+            },
+            {
+              "x": 0.58,
+              "y": 0.72,
+              "ndvi": 0.14
+            }
+          ]
+        },
+        {
+          "id": "2fa",
+          "nombre": "2FA",
+          "score": 88,
+          "score_prev": 60,
+          "sem": "verde",
+          "ndvi": 0.597,
+          "ndvi_prev": 0.254,
+          "detalle": "NDVI 0.60 · Sin actividad registrada · 0 pers · 0h",
+          "prescripcion_operativa": "Cancha 2FA: Riego de 8mm antes de las 06:00 — deficit hidrico 62.5mm, ET0=12.1mm/dia",
+          "ndvi_historial": [
+            0.409,
+            0.835,
+            0.573,
+            0.254,
+            0.597
+          ],
+          "estado_detectado": "normal",
+          "zonas_estres": {
+            "nodos": [
+              {
+                "x": 0.25,
+                "y": 0.15,
+                "stress": 0.4535,
+                "zona": "Banda Izquierda Norte"
+              },
+              {
+                "x": 0.75,
+                "y": 0.15,
+                "stress": 0.4535,
+                "zona": "Banda Derecha Norte"
+              },
+              {
+                "x": 0.25,
+                "y": 0.5,
+                "stress": 0.5711,
+                "zona": "Pasillo Central Norte"
+              },
+              {
+                "x": 0.75,
+                "y": 0.5,
+                "stress": 0.5375,
+                "zona": "Pasillo Central Sur"
+              },
+              {
+                "x": 0.25,
+                "y": 0.85,
+                "stress": 0.5039,
+                "zona": "Banda Izquierda Sur"
+              },
+              {
+                "x": 0.75,
+                "y": 0.85,
+                "stress": 0.5039,
+                "zona": "Banda Derecha Sur"
+              }
+            ],
+            "zona_critica": "Normal",
+            "prioridad": 1,
+            "stress_max": 0.5711
+          },
+          "ndre": 0.471,
+          "ccci": 0.7889,
+          "pct_baja_ndvi": 10,
+          "focos_reales": [
+            {
+              "x": 0.04,
+              "y": 0.5,
+              "ndvi": 0.129
+            },
+            {
+              "x": 0.58,
+              "y": 0.72,
+              "ndvi": 0.196
+            },
+            {
+              "x": 0.58,
+              "y": 0.17,
+              "ndvi": 0.255
+            }
+          ]
+        },
+        {
+          "id": "3fa",
+          "nombre": "3FA",
+          "score": 76,
+          "score_prev": 55,
+          "sem": "verde",
+          "ndvi": 0.546,
+          "ndvi_prev": 0.286,
+          "detalle": "NDVI 0.55 · Cancha descansada · 30 pers · 3.0h",
+          "prescripcion_operativa": "Cancha 3FA: Riego de 8mm antes de las 06:00 — deficit hidrico 62.5mm, ET0=12.1mm/dia",
+          "ndvi_historial": [
+            0.51,
+            0.743,
+            0.479,
+            0.286,
+            0.546
+          ],
+          "estado_detectado": "normal",
+          "zonas_estres": {
+            "nodos": [
+              {
+                "x": 0.25,
+                "y": 0.15,
+                "stress": 0.462,
+                "zona": "Banda Izquierda Norte"
+              },
+              {
+                "x": 0.75,
+                "y": 0.15,
+                "stress": 0.462,
+                "zona": "Banda Derecha Norte"
+              },
+              {
+                "x": 0.25,
+                "y": 0.5,
+                "stress": 0.5818,
+                "zona": "Pasillo Central Norte"
+              },
+              {
+                "x": 0.75,
+                "y": 0.5,
+                "stress": 0.5476,
+                "zona": "Pasillo Central Sur"
+              },
+              {
+                "x": 0.25,
+                "y": 0.85,
+                "stress": 0.5134,
+                "zona": "Banda Izquierda Sur"
+              },
+              {
+                "x": 0.75,
+                "y": 0.85,
+                "stress": 0.5134,
+                "zona": "Banda Derecha Sur"
+              }
+            ],
+            "zona_critica": "Normal",
+            "prioridad": 1,
+            "stress_max": 0.5818
+          },
+          "ndre": 0.399,
+          "ccci": 0.7308,
+          "pct_baja_ndvi": 20,
+          "focos_reales": [
+            {
+              "x": 0.77,
+              "y": 0.81,
+              "ndvi": 0.104
+            },
+            {
+              "x": 0.05,
+              "y": 0.06,
+              "ndvi": 0.157
+            },
+            {
+              "x": 0.23,
+              "y": 0.94,
+              "ndvi": 0.166
+            }
+          ]
+        },
+        {
+          "id": "4fa",
+          "nombre": "4FA",
+          "score": 68,
+          "score_prev": 64,
+          "sem": "amarillo",
+          "ndvi": 0.354,
+          "ndvi_prev": 0.303,
+          "detalle": "NDVI 0.35 · Sin actividad registrada · 0 pers · 0h",
+          "prescripcion_operativa": "Cancha 4FA: Riego de 8mm antes de las 06:00 — deficit hidrico 62.5mm, ET0=12.1mm/dia",
+          "ndvi_historial": [
+            0.317,
+            0.513,
+            0.328,
+            0.303,
+            0.354
+          ],
+          "estado_detectado": "normal",
+          "zonas_estres": {
+            "nodos": [
+              {
+                "x": 0.25,
+                "y": 0.15,
+                "stress": 0.4433,
+                "zona": "Banda Izquierda Norte"
+              },
+              {
+                "x": 0.75,
+                "y": 0.15,
+                "stress": 0.4433,
+                "zona": "Banda Derecha Norte"
+              },
+              {
+                "x": 0.25,
+                "y": 0.5,
+                "stress": 0.5583,
+                "zona": "Pasillo Central Norte"
+              },
+              {
+                "x": 0.75,
+                "y": 0.5,
+                "stress": 0.5254,
+                "zona": "Pasillo Central Sur"
+              },
+              {
+                "x": 0.25,
+                "y": 0.85,
+                "stress": 0.4926,
+                "zona": "Banda Izquierda Sur"
+              },
+              {
+                "x": 0.75,
+                "y": 0.85,
+                "stress": 0.4926,
+                "zona": "Banda Derecha Sur"
+              }
+            ],
+            "zona_critica": "Normal",
+            "prioridad": 1,
+            "stress_max": 0.5583
+          },
+          "ndre": 0.252,
+          "ccci": 0.7119,
+          "pct_baja_ndvi": 49,
+          "focos_reales": [
+            {
+              "x": 0.41,
+              "y": 0.19,
+              "ndvi": 0.104
+            },
+            {
+              "x": 0.59,
+              "y": 0.81,
+              "ndvi": 0.113
+            },
+            {
+              "x": 0.14,
+              "y": 0.44,
+              "ndvi": 0.153
+            }
+          ]
+        },
+        {
+          "id": "5fa",
+          "nombre": "5FA",
+          "score": 72,
+          "score_prev": 56,
+          "sem": "verde",
+          "ndvi": 0.525,
+          "ndvi_prev": 0.318,
+          "detalle": "NDVI 0.53 · Uso normal · 30 pers · 3.5h",
+          "prescripcion_operativa": "Cancha 5FA: Riego de 8mm antes de las 06:00 — deficit hidrico 62.5mm, ET0=12.1mm/dia",
+          "ndvi_historial": [
+            0.504,
+            0.777,
+            0.472,
+            0.318,
+            0.525
+          ],
+          "estado_detectado": "normal",
+          "zonas_estres": {
+            "nodos": [
+              {
+                "x": 0.25,
+                "y": 0.15,
+                "stress": 0.4571,
+                "zona": "Banda Izquierda Norte"
+              },
+              {
+                "x": 0.75,
+                "y": 0.15,
+                "stress": 0.4571,
+                "zona": "Banda Derecha Norte"
+              },
+              {
+                "x": 0.25,
+                "y": 0.5,
+                "stress": 0.5756,
+                "zona": "Pasillo Central Norte"
+              },
+              {
+                "x": 0.75,
+                "y": 0.5,
+                "stress": 0.5417,
+                "zona": "Pasillo Central Sur"
+              },
+              {
+                "x": 0.25,
+                "y": 0.85,
+                "stress": 0.5079,
+                "zona": "Banda Izquierda Sur"
+              },
+              {
+                "x": 0.75,
+                "y": 0.85,
+                "stress": 0.5079,
+                "zona": "Banda Derecha Sur"
+              }
+            ],
+            "zona_critica": "Normal",
+            "prioridad": 1,
+            "stress_max": 0.5756
+          },
+          "ndre": 0.394,
+          "ccci": 0.7505,
+          "pct_baja_ndvi": 25,
+          "focos_reales": [
+            {
+              "x": 0.77,
+              "y": 0.69,
+              "ndvi": 0.103
+            },
+            {
+              "x": 0.95,
+              "y": 0.06,
+              "ndvi": 0.109
+            },
+            {
+              "x": 0.95,
+              "y": 0.19,
+              "ndvi": 0.119
+            }
+          ]
+        },
+        {
+          "id": "6fa",
+          "nombre": "6FA",
+          "score": 69,
+          "score_prev": 67,
+          "sem": "amarillo",
+          "ndvi": 0.37,
+          "ndvi_prev": 0.334,
+          "detalle": "NDVI 0.37 · Sin actividad registrada · 0 pers · 0h",
+          "prescripcion_operativa": "Cancha 6FA: Riego de 8mm antes de las 06:00 — deficit hidrico 62.5mm, ET0=12.1mm/dia",
+          "ndvi_historial": [
+            0.365,
+            0.594,
+            0.324,
+            0.334,
+            0.37
+          ],
+          "estado_detectado": "normal",
+          "zonas_estres": {
+            "nodos": [
+              {
+                "x": 0.25,
+                "y": 0.15,
+                "stress": 0.4369,
+                "zona": "Banda Izquierda Norte"
+              },
+              {
+                "x": 0.75,
+                "y": 0.15,
+                "stress": 0.4369,
+                "zona": "Banda Derecha Norte"
+              },
+              {
+                "x": 0.25,
+                "y": 0.5,
+                "stress": 0.5501,
+                "zona": "Pasillo Central Norte"
+              },
+              {
+                "x": 0.75,
+                "y": 0.5,
+                "stress": 0.5178,
+                "zona": "Pasillo Central Sur"
+              },
+              {
+                "x": 0.25,
+                "y": 0.85,
+                "stress": 0.4854,
+                "zona": "Banda Izquierda Sur"
+              },
+              {
+                "x": 0.75,
+                "y": 0.85,
+                "stress": 0.4854,
+                "zona": "Banda Derecha Sur"
+              }
+            ],
+            "zona_critica": "Normal",
+            "prioridad": 1,
+            "stress_max": 0.5501
+          },
+          "ndre": 0.268,
+          "ccci": 0.7243,
+          "pct_baja_ndvi": 67,
+          "focos_reales": [
+            {
+              "x": 0.41,
+              "y": 0.81,
+              "ndvi": 0.112
+            },
+            {
+              "x": 0.77,
+              "y": 0.19,
+              "ndvi": 0.113
+            },
+            {
+              "x": 0.5,
+              "y": 0.56,
+              "ndvi": 0.114
+            }
+          ]
+        },
+        {
+          "id": "7fa",
+          "nombre": "7FA",
+          "score": 69,
+          "score_prev": 74,
+          "sem": "amarillo",
+          "ndvi": 0.367,
+          "ndvi_prev": 0.422,
+          "detalle": "NDVI 0.37 · Sin actividad registrada · 0 pers · 0h",
+          "prescripcion_operativa": "Cancha 7FA: Riego de 8mm antes de las 06:00 — deficit hidrico 62.5mm, ET0=12.1mm/dia",
+          "ndvi_historial": [
+            0.277,
+            0.516,
+            0.334,
+            0.422,
+            0.367
+          ],
+          "estado_detectado": "normal",
+          "zonas_estres": {
+            "nodos": [
+              {
+                "x": 0.25,
+                "y": 0.15,
+                "stress": 0.4189,
+                "zona": "Banda Izquierda Norte"
+              },
+              {
+                "x": 0.75,
+                "y": 0.15,
+                "stress": 0.4189,
+                "zona": "Banda Derecha Norte"
+              },
+              {
+                "x": 0.25,
+                "y": 0.5,
+                "stress": 0.5275,
+                "zona": "Pasillo Central Norte"
+              },
+              {
+                "x": 0.75,
+                "y": 0.5,
+                "stress": 0.4965,
+                "zona": "Pasillo Central Sur"
+              },
+              {
+                "x": 0.25,
+                "y": 0.85,
+                "stress": 0.4655,
+                "zona": "Banda Izquierda Sur"
+              },
+              {
+                "x": 0.75,
+                "y": 0.85,
+                "stress": 0.4655,
+                "zona": "Banda Derecha Sur"
+              }
+            ],
+            "zona_critica": "Normal",
+            "prioridad": 1,
+            "stress_max": 0.5275
+          },
+          "ndre": 0.257,
+          "ccci": 0.7003,
+          "pct_baja_ndvi": 89,
+          "focos_reales": [
+            {
+              "x": 0.38,
+              "y": 0.56,
+              "ndvi": 0.103
+            },
+            {
+              "x": 0.46,
+              "y": 0.19,
+              "ndvi": 0.109
+            },
+            {
+              "x": 0.38,
+              "y": 0.44,
+              "ndvi": 0.112
+            }
+          ]
+        },
+        {
+          "id": "8fa",
+          "nombre": "8FA",
+          "score": 59,
+          "score_prev": 64,
+          "sem": "amarillo",
+          "ndvi": 0.375,
+          "ndvi_prev": 0.437,
+          "detalle": "NDVI 0.38 · Uso normal · 45 pers · 6.5h",
+          "prescripcion_operativa": "Cancha 8FA: Riego de 8mm antes de las 06:00 — deficit hidrico 62.5mm, ET0=12.1mm/dia",
+          "ndvi_historial": [
+            0.278,
+            0.506,
+            0.344,
+            0.437,
+            0.375
+          ],
+          "estado_detectado": "normal",
+          "zonas_estres": {
+            "nodos": [
+              {
+                "x": 0.25,
+                "y": 0.15,
+                "stress": 0.4327,
+                "zona": "Banda Izquierda Norte"
+              },
+              {
+                "x": 0.75,
+                "y": 0.15,
+                "stress": 0.4327,
+                "zona": "Banda Derecha Norte"
+              },
+              {
+                "x": 0.25,
+                "y": 0.5,
+                "stress": 0.5448,
+                "zona": "Pasillo Central Norte"
+              },
+              {
+                "x": 0.75,
+                "y": 0.5,
+                "stress": 0.5128,
+                "zona": "Pasillo Central Sur"
+              },
+              {
+                "x": 0.25,
+                "y": 0.85,
+                "stress": 0.4807,
+                "zona": "Banda Izquierda Sur"
+              },
+              {
+                "x": 0.75,
+                "y": 0.85,
+                "stress": 0.4807,
+                "zona": "Banda Derecha Sur"
+              }
+            ],
+            "zona_critica": "Normal",
+            "prioridad": 1,
+            "stress_max": 0.5448
+          },
+          "ndre": 0.268,
+          "ccci": 0.7147,
+          "pct_baja_ndvi": 78,
+          "focos_reales": [
+            {
+              "x": 0.54,
+              "y": 0.56,
+              "ndvi": 0.119
+            },
+            {
+              "x": 0.71,
+              "y": 0.56,
+              "ndvi": 0.119
+            },
+            {
+              "x": 0.12,
+              "y": 0.56,
+              "ndvi": 0.12
+            }
+          ]
+        },
+        {
+          "id": "9fa",
+          "nombre": "9FA",
+          "score": 73,
+          "score_prev": 70,
+          "sem": "verde",
+          "ndvi": 0.468,
+          "ndvi_prev": 0.428,
+          "detalle": "NDVI 0.47 · Cancha descansada · 15 pers · 3.0h · Recuperación activa ↗",
+          "prescripcion_operativa": "Cancha 9FA: Riego de 8mm antes de las 06:00 — deficit hidrico 62.5mm, ET0=12.1mm/dia",
+          "ndvi_historial": [
+            0.34,
+            0.367,
+            0.666,
+            0.435,
+            0.468
+          ],
+          "estado_detectado": "normal",
+          "zonas_estres": {
+            "nodos": [
+              {
+                "x": 0.25,
+                "y": 0.15,
+                "stress": 0.4342,
+                "zona": "Banda Izquierda Norte"
+              },
+              {
+                "x": 0.75,
+                "y": 0.15,
+                "stress": 0.4342,
+                "zona": "Banda Derecha Norte"
+              },
+              {
+                "x": 0.25,
+                "y": 0.5,
+                "stress": 0.5468,
+                "zona": "Pasillo Central Norte"
+              },
+              {
+                "x": 0.75,
+                "y": 0.5,
+                "stress": 0.5146,
+                "zona": "Pasillo Central Sur"
+              },
+              {
+                "x": 0.25,
+                "y": 0.85,
+                "stress": 0.4825,
+                "zona": "Banda Izquierda Sur"
+              },
+              {
+                "x": 0.75,
+                "y": 0.85,
+                "stress": 0.4825,
+                "zona": "Banda Derecha Sur"
+              }
+            ],
+            "zona_critica": "Normal",
+            "prioridad": 1,
+            "stress_max": 0.5468
+          },
+          "ndre": 0.356,
+          "ccci": 0.7607,
+          "pct_baja_ndvi": 47,
+          "focos_reales": [
+            {
+              "x": 0.71,
+              "y": 0.94,
+              "ndvi": 0.103
+            },
+            {
+              "x": 0.12,
+              "y": 0.31,
+              "ndvi": 0.119
+            },
+            {
+              "x": 0.38,
+              "y": 0.19,
+              "ndvi": 0.139
+            }
+          ]
+        },
+        {
+          "id": "10fa",
+          "nombre": "10FA",
+          "score": 77,
+          "score_prev": 77,
+          "sem": "verde",
+          "ndvi": 0.456,
+          "ndvi_prev": 0.463,
+          "detalle": "NDVI 0.46 · Sin actividad registrada · 0 pers · 0h · Recuperación activa ↗",
+          "prescripcion_operativa": "Cancha 10FA: Riego de 8mm antes de las 06:00 — deficit hidrico 62.5mm, ET0=12.1mm/dia",
+          "ndvi_historial": [
+            0.324,
+            0.348,
+            0.638,
+            0.419,
+            0.463
+          ],
+          "estado_detectado": "normal",
+          "zonas_estres": {
+            "nodos": [
+              {
+                "x": 0.25,
+                "y": 0.15,
+                "stress": 0.4101,
+                "zona": "Banda Izquierda Norte"
+              },
+              {
+                "x": 0.75,
+                "y": 0.15,
+                "stress": 0.4101,
+                "zona": "Banda Derecha Norte"
+              },
+              {
+                "x": 0.25,
+                "y": 0.5,
+                "stress": 0.5164,
+                "zona": "Pasillo Central Norte"
+              },
+              {
+                "x": 0.75,
+                "y": 0.5,
+                "stress": 0.486,
+                "zona": "Pasillo Central Sur"
+              },
+              {
+                "x": 0.25,
+                "y": 0.85,
+                "stress": 0.4557,
+                "zona": "Banda Izquierda Sur"
+              },
+              {
+                "x": 0.75,
+                "y": 0.85,
+                "stress": 0.4557,
+                "zona": "Banda Derecha Sur"
+              }
+            ],
+            "zona_critica": "Normal",
+            "prioridad": 1,
+            "stress_max": 0.5164
+          },
+          "ndre": 0.346,
+          "ccci": 0.7588,
+          "pct_baja_ndvi": 49,
+          "focos_reales": [
+            {
+              "x": 0.21,
+              "y": 0.81,
+              "ndvi": 0.103
+            },
+            {
+              "x": 0.54,
+              "y": 0.44,
+              "ndvi": 0.106
+            },
+            {
+              "x": 0.71,
+              "y": 0.31,
+              "ndvi": 0.108
+            }
+          ]
+        },
+        {
+          "id": "1fp",
+          "nombre": "1FP",
+          "score": 81,
+          "score_prev": 55,
+          "sem": "verde",
+          "ndvi": 0.617,
+          "ndvi_prev": 0.295,
+          "detalle": "NDVI 0.62 · Cancha descansada · 30 pers · 3.0h",
+          "prescripcion_operativa": "Cancha 1FP: Riego de 8mm antes de las 06:00 — deficit hidrico 62.5mm, ET0=12.1mm/dia",
+          "ndvi_historial": [
+            0.416,
+            0.862,
+            0.597,
+            0.295,
+            0.617
+          ],
+          "estado_detectado": "normal",
+          "zonas_estres": {
+            "nodos": [
+              {
+                "x": 0.25,
+                "y": 0.15,
+                "stress": 0.445,
+                "zona": "Banda Izquierda Norte"
+              },
+              {
+                "x": 0.75,
+                "y": 0.15,
+                "stress": 0.445,
+                "zona": "Banda Derecha Norte"
+              },
+              {
+                "x": 0.25,
+                "y": 0.5,
+                "stress": 0.5603,
+                "zona": "Pasillo Central Norte"
+              },
+              {
+                "x": 0.75,
+                "y": 0.5,
+                "stress": 0.5274,
+                "zona": "Pasillo Central Sur"
+              },
+              {
+                "x": 0.25,
+                "y": 0.85,
+                "stress": 0.4944,
+                "zona": "Banda Izquierda Sur"
+              },
+              {
+                "x": 0.75,
+                "y": 0.85,
+                "stress": 0.4944,
+                "zona": "Banda Derecha Sur"
+              }
+            ],
+            "zona_critica": "Normal",
+            "prioridad": 1,
+            "stress_max": 0.5603
+          },
+          "ndre": 0.493,
+          "ccci": 0.799,
+          "pct_baja_ndvi": 10,
+          "focos_reales": [
+            {
+              "x": 0.81,
+              "y": 0.83,
+              "ndvi": 0.196
+            },
+            {
+              "x": 0.58,
+              "y": 0.28,
+              "ndvi": 0.199
+            },
+            {
+              "x": 0.88,
+              "y": 0.83,
+              "ndvi": 0.219
+            }
+          ]
+        },
+        {
+          "id": "2fp",
+          "nombre": "2FP",
+          "score": 71,
+          "score_prev": 59,
+          "sem": "verde",
+          "ndvi": 0.387,
+          "ndvi_prev": 0.242,
+          "detalle": "NDVI 0.39 · Sin actividad registrada · 0 pers · 0h",
+          "prescripcion_operativa": "Cancha 2FP: Riego de 8mm antes de las 06:00 — deficit hidrico 62.5mm, ET0=12.1mm/dia",
+          "ndvi_historial": [
+            0.36,
+            0.624,
+            0.337,
+            0.242,
+            0.387
+          ],
+          "estado_detectado": "normal",
+          "zonas_estres": {
+            "nodos": [
+              {
+                "x": 0.25,
+                "y": 0.15,
+                "stress": 0.456,
+                "zona": "Banda Izquierda Norte"
+              },
+              {
+                "x": 0.75,
+                "y": 0.15,
+                "stress": 0.456,
+                "zona": "Banda Derecha Norte"
+              },
+              {
+                "x": 0.25,
+                "y": 0.5,
+                "stress": 0.5742,
+                "zona": "Pasillo Central Norte"
+              },
+              {
+                "x": 0.75,
+                "y": 0.5,
+                "stress": 0.5404,
+                "zona": "Pasillo Central Sur"
+              },
+              {
+                "x": 0.25,
+                "y": 0.85,
+                "stress": 0.5067,
+                "zona": "Banda Izquierda Sur"
+              },
+              {
+                "x": 0.75,
+                "y": 0.85,
+                "stress": 0.5067,
+                "zona": "Banda Derecha Sur"
+              }
+            ],
+            "zona_critica": "Normal",
+            "prioridad": 1,
+            "stress_max": 0.5742
+          },
+          "ndre": 0.297,
+          "ccci": 0.7674,
+          "pct_baja_ndvi": 35,
+          "focos_reales": [
+            {
+              "x": 0.27,
+              "y": 0.39,
+              "ndvi": 0.133
+            },
+            {
+              "x": 0.27,
+              "y": 0.17,
+              "ndvi": 0.156
+            },
+            {
+              "x": 0.27,
+              "y": 0.28,
+              "ndvi": 0.16
+            }
+          ]
+        }
+      ]
+    },
+    "sede": {
+      "nombre": "Sede Central",
+      "score": 75,
+      "score_prev": 75,
+      "sem": "amarillo",
+      "detalle": "InSAR Anexo Norte: 0.22 mm · Landsat: 41.2°C"
+    },
+    "poli": {
+      "nombre": "Polideportivo Feijóo",
+      "score": 39,
+      "score_prev": 44,
+      "sem": "rojo",
+      "detalle": "Básquet InSAR: 0.85 mm · Playón: 0.72 mm"
+    },
+    "piletas": {
+      "nombre": "Complejo Acuático",
+      "score": 91,
+      "score_prev": 89,
+      "sem": "verde",
+      "detalle": "Calidad agua OK · InSAR: 0.35 mm"
+    }
+  },
+  "usuarios": {
+    "roger": {
+      "nombre": "Roger Bernal",
+      "tipo": "canchero",
+      "sectores": [
+        "canchero"
+      ],
+      "sort_by_score": false,
+      "proximo_partido": null,
+      "kpis": [
+        {
+          "label": "NDVI 1FA",
+          "value": "0.283",
+          "value_prev": "0.413",
+          "unit": "",
+          "sub": "CRÍTICO — carga extrema · conf:ALTA",
+          "sem": "rojo"
+        },
+        {
+          "label": "NDVI 2FP",
+          "value": "0.242",
+          "value_prev": "0.337",
+          "unit": "",
+          "sub": "Bajo · conf:ALTA",
+          "sem": "verde"
+        },
+        {
+          "label": "Dollar Spot",
+          "value": "30",
+          "value_prev": "—",
+          "unit": "%",
+          "sub": "Smith-Kerns · 22h T/HR favorables 48h",
+          "sem": "rojo"
+        },
+        {
+          "label": "Score VO",
+          "value": "61",
+          "value_prev": "68",
+          "unit": "",
+          "sub": "Promedio 12 canchas · 2026-12-25",
+          "sem": "amarillo"
+        }
+      ],
+      "acciones": [
+        "Ventana de corte: VENTANA ÓPTIMA — 26 mm · 1200 RPM",
+        "1FA: DESCANSO URGENTE — 1845 pers·h · NDVI 0.283 [conf:ALTA] — no programar sesiones hasta recuperación",
+        "8FA: DESCANSO URGENTE — 676 pers·h · NDVI 0.437 [conf:ALTA] — no programar sesiones hasta recuperación",
+        "9FA: DESCANSO URGENTE — 676 pers·h · NDVI 0.428 [conf:ALTA] — no programar sesiones hasta recuperación",
+        "Fungicida URGENTE — todas las canchas — 30% Dollar Spot · 22h favorables 48h — aplicar HOY",
+        "Fertilizar N 2FA · 3FA · 1FP — GNDVI medio 0.250 < 0.28 — 20 kg N/ha esta semana"
+      ],
+      "tareas_semana": [
+        {
+          "dia_offset": 0,
+          "dia_nombre": "Lun",
+          "fecha_iso": "2026-12-21",
+          "tareas": [
+            "Aplicar fungicida 4FA zona central y lateral sur",
+            "Verificar drenaje lateral 4FA"
+          ],
+          "es_partido": false
+        },
+        {
+          "dia_offset": 1,
+          "dia_nombre": "Mar",
+          "fecha_iso": "2026-12-22",
+          "tareas": [
+            "Regar 3FA y 4FA: 25 min por sector",
+            "Fungicida preventivo 1FA/3FA"
+          ],
+          "es_partido": false
+        },
+        {
+          "dia_offset": 2,
+          "dia_nombre": "Mié",
+          "fecha_iso": "2026-12-23",
+          "tareas": [
+            "Cortar 2FA y 4FA temprano (7-9 hs)",
+            "Fertilizar 2FA: 20 kg N/ha"
+          ],
+          "es_partido": false
+        },
+        {
+          "dia_offset": 3,
+          "dia_nombre": "Jue",
+          "fecha_iso": "2026-12-24",
+          "tareas": [
+            "Sembrar 4FA zona central (85 m²)",
+            "Regar 1FA y 3FA"
+          ],
+          "es_partido": false
+        },
+        {
+          "dia_offset": 4,
+          "dia_nombre": "Vie",
+          "fecha_iso": "2026-12-25",
+          "tareas": [
+            "Aerificar porterías Amalfitani",
+            "Inspección general campo principal"
+          ],
+          "es_partido": false
+        },
+        {
+          "dia_offset": 5,
+          "dia_nombre": "Sáb",
+          "fecha_iso": "2026-12-26",
+          "tareas": [
+            "Inspección Poli Feijóo — básquet y playón norte",
+            "Riego mantenimiento 1FA y 3FA"
+          ],
+          "es_partido": false
+        },
+        {
+          "dia_offset": 6,
+          "dia_nombre": "Dom",
+          "fecha_iso": "2026-12-27",
+          "tareas": [
+            "Revisión integral — VO + Amalfitani + Poli",
+            "Control sistema de riego todos los campos"
+          ],
+          "es_partido": false
+        }
+      ],
+      "heatmaps": {
+        "1fa": {
+          "archivo": "heatmaps/heatmap_1fa.png",
+          "ndvi": 0.448,
+          "ipos": 1845,
+          "semaforo": "rojo",
+          "texto": "Cancha al límite — necesita descanso",
+          "detalle": "585 personas · 74h esta semana",
+          "gndvi": 0.412,
+          "n_status": "borderline",
+          "n_rec": "Fertilización preventiva recomendable",
+          "prescripcion_operativa": "Cancha 1FA: Riego de 8mm antes de las 06:00 — deficit hidrico 62.5mm, ET0=12.1mm/dia",
+          "estado_detectado": "normal",
+          "zonas_estres": {
+            "nodos": [
+              {
+                "x": 0.25,
+                "y": 0.15,
+                "stress": 0.4643,
+                "zona": "Banda Izquierda Norte"
+              },
+              {
+                "x": 0.75,
+                "y": 0.15,
+                "stress": 0.4643,
+                "zona": "Banda Derecha Norte"
+              },
+              {
+                "x": 0.25,
+                "y": 0.5,
+                "stress": 0.5847,
+                "zona": "Pasillo Central Norte"
+              },
+              {
+                "x": 0.75,
+                "y": 0.5,
+                "stress": 0.5503,
+                "zona": "Pasillo Central Sur"
+              },
+              {
+                "x": 0.25,
+                "y": 0.85,
+                "stress": 0.5159,
+                "zona": "Banda Izquierda Sur"
+              },
+              {
+                "x": 0.75,
+                "y": 0.85,
+                "stress": 0.5159,
+                "zona": "Banda Derecha Sur"
+              }
+            ],
+            "zona_critica": "Normal",
+            "prioridad": 1,
+            "stress_max": 0.5847
+          },
+          "hermes_umbral_dinamico": 0.2334,
+          "hermes_confianza": "ALTA",
+          "hermes_status": "NOMINAL_GREEN",
+          "hermes_ndvi_fuente": "OPTICO_DIRECTO",
+          "pct_baja_ndvi": 37,
+          "focos_reales": [
+            {
+              "x": 0.88,
+              "y": 0.5,
+              "ndvi": 0.129
+            },
+            {
+              "x": 0.35,
+              "y": 0.17,
+              "ndvi": 0.132
+            },
+            {
+              "x": 0.58,
+              "y": 0.72,
+              "ndvi": 0.14
+            }
+          ],
+          "ndvi_2d": [
+            [
+              0.338134765625,
+              0.41064453125,
+              0.3916015625,
+              0.2388916015625,
+              0.073974609375,
+              0.040374755859375,
+              0.047576904296875,
+              0.0,
+              0.316162109375,
+              0.412109375,
+              0.0,
+              0.0,
+              0.5224609375
+            ],
+            [
+              0.05718994140625,
+              0.2137451171875,
+              0.408935546875,
+              0.373291015625,
+              0.01053619384765625,
+              0.06878662109375,
+              0.08477783203125,
+              0.0,
+              0.42724609375,
+              0.448486328125,
+              0.0,
+              0.06707763671875,
+              0.533203125
+            ],
+            [
+              0.0,
+              0.0,
+              0.1800537109375,
+              0.280029296875,
+              0.0,
+              0.2152099609375,
+              0.1822509765625,
+              0.1402587890625,
+              0.53173828125,
+              0.373291015625,
+              0.0,
+              0.0259552001953125,
+              0.468505859375
+            ],
+            [
+              0.0,
+              0.0,
+              0.09869384765625,
+              0.2362060546875,
+              0.31103515625,
+              0.43115234375,
+              0.267822265625,
+              0.0377197265625,
+              0.5244140625,
+              0.268798828125,
+              0.0,
+              0.06292724609375,
+              0.49853515625
+            ],
+            [
+              0.154052734375,
+              0.0,
+              0.0,
+              0.1533203125,
+              0.385009765625,
+              0.4921875,
+              0.155029296875,
+              0.0,
+              0.51416015625,
+              0.1949462890625,
+              0.0,
+              0.1290283203125,
+              0.5263671875
+            ],
+            [
+              0.40771484375,
+              0.2156982421875,
+              0.0,
+              0.0,
+              0.1688232421875,
+              0.2073974609375,
+              0.0,
+              0.0411376953125,
+              0.491943359375,
+              0.1944580078125,
+              0.0,
+              0.305419921875,
+              0.56640625
+            ],
+            [
+              0.34716796875,
+              0.412353515625,
+              0.336181640625,
+              0.08856201171875,
+              0.02532958984375,
+              0.040985107421875,
+              0.0,
+              0.1727294921875,
+              0.47021484375,
+              0.1405029296875,
+              0.0,
+              0.31689453125,
+              0.6015625
+            ],
+            [
+              0.325439453125,
+              0.36279296875,
+              0.334716796875,
+              0.25732421875,
+              0.1324462890625,
+              0.0,
+              0.0,
+              0.330810546875,
+              0.476806640625,
+              0.038726806640625,
+              0.0,
+              0.318359375,
+              0.603515625
+            ],
+            [
+              0.1649169921875,
+              0.259033203125,
+              0.33837890625,
+              0.441162109375,
+              0.344970703125,
+              0.03765869140625,
+              0.0,
+              0.243408203125,
+              0.454833984375,
+              0.0,
+              0.0,
+              0.470458984375,
+              0.5908203125
+            ]
+          ],
+          "ndre": 0.322,
+          "ccci": 0.7188,
+          "bsi": -0.099,
+          "ndwi": 0.151
+        },
+        "8fa": {
+          "archivo": "heatmaps/heatmap_8fa.png",
+          "ndvi": 0.375,
+          "ipos": 676.5,
+          "semaforo": "rojo",
+          "texto": "Cancha al límite — necesita descanso",
+          "detalle": "240 personas · 33h esta semana",
+          "gndvi": 0.356,
+          "n_status": "bajo",
+          "n_rec": "Fertilizar esta semana — déficit N moderado",
+          "prescripcion_operativa": "Cancha 8FA: Riego de 8mm antes de las 06:00 — deficit hidrico 62.5mm, ET0=12.1mm/dia",
+          "estado_detectado": "normal",
+          "zonas_estres": {
+            "nodos": [
+              {
+                "x": 0.25,
+                "y": 0.15,
+                "stress": 0.4327,
+                "zona": "Banda Izquierda Norte"
+              },
+              {
+                "x": 0.75,
+                "y": 0.15,
+                "stress": 0.4327,
+                "zona": "Banda Derecha Norte"
+              },
+              {
+                "x": 0.25,
+                "y": 0.5,
+                "stress": 0.5448,
+                "zona": "Pasillo Central Norte"
+              },
+              {
+                "x": 0.75,
+                "y": 0.5,
+                "stress": 0.5128,
+                "zona": "Pasillo Central Sur"
+              },
+              {
+                "x": 0.25,
+                "y": 0.85,
+                "stress": 0.4807,
+                "zona": "Banda Izquierda Sur"
+              },
+              {
+                "x": 0.75,
+                "y": 0.85,
+                "stress": 0.4807,
+                "zona": "Banda Derecha Sur"
+              }
+            ],
+            "zona_critica": "Normal",
+            "prioridad": 1,
+            "stress_max": 0.5448
+          },
+          "hermes_umbral_dinamico": 0.3874,
+          "hermes_confianza": "ALTA",
+          "hermes_status": "NOMINAL_GREEN",
+          "hermes_ndvi_fuente": "OPTICO_DIRECTO",
+          "pct_baja_ndvi": 78,
+          "focos_reales": [
+            {
+              "x": 0.54,
+              "y": 0.56,
+              "ndvi": 0.119
+            },
+            {
+              "x": 0.71,
+              "y": 0.56,
+              "ndvi": 0.119
+            },
+            {
+              "x": 0.12,
+              "y": 0.56,
+              "ndvi": 0.12
+            }
+          ],
+          "ndvi_2d": [
+            [
+              0.282470703125,
+              0.01125335693359375,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.06085205078125,
+              0.0,
+              0.056427001953125,
+              0.1612548828125
+            ],
+            [
+              0.06317138671875,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.08148193359375,
+              0.1669921875,
+              0.277099609375,
+              0.0633544921875,
+              0.2144775390625,
+              0.15478515625
+            ],
+            [
+              0.274658203125,
+              0.05828857421875,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.35791015625,
+              0.274658203125,
+              0.099365234375,
+              0.004955291748046875,
+              0.3349609375,
+              0.2486572265625
+            ],
+            [
+              0.2052001953125,
+              0.1204833984375,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.11859130859375,
+              0.2313232421875,
+              0.1190185546875,
+              0.2379150390625,
+              0.1864013671875,
+              0.0
+            ],
+            [
+              0.0,
+              0.06304931640625,
+              0.0,
+              0.0,
+              0.0207977294921875,
+              0.0,
+              0.0,
+              0.209716796875,
+              0.26416015625,
+              0.2325439453125,
+              0.2041015625,
+              0.13916015625
+            ],
+            [
+              0.0,
+              0.0,
+              0.037994384765625,
+              0.146484375,
+              0.0283203125,
+              0.0,
+              0.0,
+              0.031646728515625,
+              0.239501953125,
+              0.35693359375,
+              0.4775390625,
+              0.4443359375
+            ],
+            [
+              0.0,
+              0.0,
+              0.349853515625,
+              0.2919921875,
+              0.049346923828125,
+              0.07391357421875,
+              0.0460205078125,
+              0.0,
+              0.0,
+              0.1929931640625,
+              0.35888671875,
+              0.42041015625
+            ],
+            [
+              0.165283203125,
+              0.136474609375,
+              0.31494140625,
+              0.19775390625,
+              0.0,
+              0.096923828125,
+              0.1827392578125,
+              0.1416015625,
+              0.143798828125,
+              0.02642822265625,
+              0.0,
+              0.271240234375
+            ]
+          ],
+          "ndre": 0.268,
+          "ccci": 0.7147,
+          "bsi": -0.049,
+          "ndwi": 0.092
+        },
+        "9fa": {
+          "archivo": "heatmaps/heatmap_9fa.png",
+          "ndvi": 0.468,
+          "ipos": 676.5,
+          "semaforo": "rojo",
+          "texto": "Cancha al límite — necesita descanso",
+          "detalle": "240 personas · 33h esta semana",
+          "gndvi": 0.433,
+          "n_status": "borderline",
+          "n_rec": "Fertilización preventiva recomendable",
+          "prescripcion_operativa": "Cancha 9FA: Riego de 8mm antes de las 06:00 — deficit hidrico 62.5mm, ET0=12.1mm/dia",
+          "estado_detectado": "normal",
+          "zonas_estres": {
+            "nodos": [
+              {
+                "x": 0.25,
+                "y": 0.15,
+                "stress": 0.4342,
+                "zona": "Banda Izquierda Norte"
+              },
+              {
+                "x": 0.75,
+                "y": 0.15,
+                "stress": 0.4342,
+                "zona": "Banda Derecha Norte"
+              },
+              {
+                "x": 0.25,
+                "y": 0.5,
+                "stress": 0.5468,
+                "zona": "Pasillo Central Norte"
+              },
+              {
+                "x": 0.75,
+                "y": 0.5,
+                "stress": 0.5146,
+                "zona": "Pasillo Central Sur"
+              },
+              {
+                "x": 0.25,
+                "y": 0.85,
+                "stress": 0.4825,
+                "zona": "Banda Izquierda Sur"
+              },
+              {
+                "x": 0.75,
+                "y": 0.85,
+                "stress": 0.4825,
+                "zona": "Banda Derecha Sur"
+              }
+            ],
+            "zona_critica": "Normal",
+            "prioridad": 1,
+            "stress_max": 0.5468
+          },
+          "hermes_umbral_dinamico": 0.3784,
+          "hermes_confianza": "ALTA",
+          "hermes_status": "NOMINAL_GREEN",
+          "hermes_ndvi_fuente": "OPTICO_DIRECTO",
+          "pct_baja_ndvi": 47,
+          "focos_reales": [
+            {
+              "x": 0.71,
+              "y": 0.94,
+              "ndvi": 0.103
+            },
+            {
+              "x": 0.12,
+              "y": 0.31,
+              "ndvi": 0.119
+            },
+            {
+              "x": 0.38,
+              "y": 0.19,
+              "ndvi": 0.139
+            }
+          ],
+          "ndvi_2d": [
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.16015625,
+              0.32666015625,
+              0.357177734375,
+              0.10321044921875,
+              0.01103973388671875,
+              0.26416015625,
+              0.33203125
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.139892578125,
+              0.33544921875,
+              0.402099609375,
+              0.377197265625,
+              0.283935546875,
+              0.28759765625,
+              0.383544921875,
+              0.2418212890625
+            ],
+            [
+              0.0,
+              0.06085205078125,
+              0.0,
+              0.056427001953125,
+              0.1612548828125,
+              0.331787109375,
+              0.372314453125,
+              0.334716796875,
+              0.3154296875,
+              0.36962890625,
+              0.3388671875,
+              0.030853271484375
+            ],
+            [
+              0.1669921875,
+              0.277099609375,
+              0.0633544921875,
+              0.2144775390625,
+              0.15478515625,
+              0.412109375,
+              0.427490234375,
+              0.4140625,
+              0.41748046875,
+              0.47021484375,
+              0.443115234375,
+              0.28662109375
+            ],
+            [
+              0.274658203125,
+              0.099365234375,
+              0.004955291748046875,
+              0.3349609375,
+              0.2486572265625,
+              0.07818603515625,
+              0.2200927734375,
+              0.41796875,
+              0.52685546875,
+              0.489501953125,
+              0.262939453125,
+              0.335205078125
+            ],
+            [
+              0.2313232421875,
+              0.1190185546875,
+              0.2379150390625,
+              0.1864013671875,
+              0.0,
+              0.0,
+              0.0214996337890625,
+              0.397705078125,
+              0.53076171875,
+              0.30810546875,
+              0.0,
+              0.1861572265625
+            ],
+            [
+              0.209716796875,
+              0.26416015625,
+              0.2325439453125,
+              0.2041015625,
+              0.13916015625,
+              0.0091400146484375,
+              0.17236328125,
+              0.5146484375,
+              0.448486328125,
+              0.242919921875,
+              0.03729248046875,
+              0.31884765625
+            ],
+            [
+              0.031646728515625,
+              0.239501953125,
+              0.35693359375,
+              0.4775390625,
+              0.4443359375,
+              0.288330078125,
+              0.329833984375,
+              0.50634765625,
+              0.44873046875,
+              0.334228515625,
+              0.279052734375,
+              0.2135009765625
+            ]
+          ],
+          "ndre": 0.356,
+          "ccci": 0.7607,
+          "bsi": -0.108,
+          "ndwi": 0.167
+        },
+        "5fa": {
+          "archivo": "heatmaps/heatmap_5fa.png",
+          "ndvi": 0.525,
+          "ipos": 298.5,
+          "semaforo": "rojo",
+          "texto": "Uso muy alto — monitorear de cerca",
+          "detalle": "105 personas · 23h esta semana",
+          "gndvi": 0.483,
+          "n_status": "ok",
+          "n_rec": "Nitrógeno adecuado",
+          "prescripcion_operativa": "Cancha 5FA: Riego de 8mm antes de las 06:00 — deficit hidrico 62.5mm, ET0=12.1mm/dia",
+          "estado_detectado": "normal",
+          "zonas_estres": {
+            "nodos": [
+              {
+                "x": 0.25,
+                "y": 0.15,
+                "stress": 0.4571,
+                "zona": "Banda Izquierda Norte"
+              },
+              {
+                "x": 0.75,
+                "y": 0.15,
+                "stress": 0.4571,
+                "zona": "Banda Derecha Norte"
+              },
+              {
+                "x": 0.25,
+                "y": 0.5,
+                "stress": 0.5756,
+                "zona": "Pasillo Central Norte"
+              },
+              {
+                "x": 0.75,
+                "y": 0.5,
+                "stress": 0.5417,
+                "zona": "Pasillo Central Sur"
+              },
+              {
+                "x": 0.25,
+                "y": 0.85,
+                "stress": 0.5079,
+                "zona": "Banda Izquierda Sur"
+              },
+              {
+                "x": 0.75,
+                "y": 0.85,
+                "stress": 0.5079,
+                "zona": "Banda Derecha Sur"
+              }
+            ],
+            "zona_critica": "Normal",
+            "prioridad": 1,
+            "stress_max": 0.5756
+          },
+          "hermes_umbral_dinamico": 0.2684,
+          "hermes_confianza": "ALTA",
+          "hermes_status": "NOMINAL_GREEN",
+          "hermes_ndvi_fuente": "OPTICO_DIRECTO",
+          "pct_baja_ndvi": 25,
+          "focos_reales": [
+            {
+              "x": 0.77,
+              "y": 0.69,
+              "ndvi": 0.103
+            },
+            {
+              "x": 0.95,
+              "y": 0.06,
+              "ndvi": 0.109
+            },
+            {
+              "x": 0.95,
+              "y": 0.19,
+              "ndvi": 0.119
+            }
+          ],
+          "ndvi_2d": [
+            [
+              0.4892578125,
+              0.56298828125,
+              0.53662109375,
+              0.5283203125,
+              0.5478515625,
+              0.52392578125,
+              0.39208984375,
+              0.0200653076171875,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.52685546875,
+              0.55517578125,
+              0.53662109375,
+              0.54736328125,
+              0.54296875,
+              0.517578125,
+              0.50830078125,
+              0.414306640625,
+              0.0306549072265625,
+              0.0,
+              0.0
+            ],
+            [
+              0.5458984375,
+              0.5498046875,
+              0.54150390625,
+              0.54150390625,
+              0.5380859375,
+              0.517578125,
+              0.52001953125,
+              0.456298828125,
+              0.10272216796875,
+              0.0,
+              0.0
+            ],
+            [
+              0.55810546875,
+              0.56103515625,
+              0.55712890625,
+              0.537109375,
+              0.5224609375,
+              0.52392578125,
+              0.48486328125,
+              0.190185546875,
+              0.062347412109375,
+              0.043426513671875,
+              0.0285186767578125
+            ],
+            [
+              0.54541015625,
+              0.5595703125,
+              0.5732421875,
+              0.56103515625,
+              0.5322265625,
+              0.483642578125,
+              0.361083984375,
+              0.05194091796875,
+              0.233154296875,
+              0.273681640625,
+              0.154296875
+            ],
+            [
+              0.5263671875,
+              0.56298828125,
+              0.58544921875,
+              0.5703125,
+              0.5,
+              0.288330078125,
+              0.20654296875,
+              0.11883544921875,
+              0.259033203125,
+              0.296142578125,
+              0.220703125
+            ],
+            [
+              0.548828125,
+              0.57080078125,
+              0.5703125,
+              0.52001953125,
+              0.309326171875,
+              0.06903076171875,
+              0.21826171875,
+              0.0,
+              0.051361083984375,
+              0.20849609375,
+              0.1185302734375
+            ],
+            [
+              0.54931640625,
+              0.56005859375,
+              0.51171875,
+              0.3212890625,
+              0.096435546875,
+              0.0,
+              0.0,
+              0.0,
+              0.1435546875,
+              0.26806640625,
+              0.10894775390625
+            ]
+          ],
+          "ndre": 0.394,
+          "ccci": 0.7505,
+          "bsi": -0.093,
+          "ndwi": 0.135
+        },
+        "3fa": {
+          "archivo": "heatmaps/heatmap_3fa.png",
+          "ndvi": 0.546,
+          "ipos": 180,
+          "semaforo": "amarillo",
+          "texto": "Uso moderado — seguir de cerca",
+          "detalle": "60 personas · 6h esta semana",
+          "gndvi": 0.488,
+          "n_status": "ok",
+          "n_rec": "Nitrógeno adecuado",
+          "prescripcion_operativa": "Cancha 3FA: Riego de 8mm antes de las 06:00 — deficit hidrico 62.5mm, ET0=12.1mm/dia",
+          "estado_detectado": "normal",
+          "zonas_estres": {
+            "nodos": [
+              {
+                "x": 0.25,
+                "y": 0.15,
+                "stress": 0.462,
+                "zona": "Banda Izquierda Norte"
+              },
+              {
+                "x": 0.75,
+                "y": 0.15,
+                "stress": 0.462,
+                "zona": "Banda Derecha Norte"
+              },
+              {
+                "x": 0.25,
+                "y": 0.5,
+                "stress": 0.5818,
+                "zona": "Pasillo Central Norte"
+              },
+              {
+                "x": 0.75,
+                "y": 0.5,
+                "stress": 0.5476,
+                "zona": "Pasillo Central Sur"
+              },
+              {
+                "x": 0.25,
+                "y": 0.85,
+                "stress": 0.5134,
+                "zona": "Banda Izquierda Sur"
+              },
+              {
+                "x": 0.75,
+                "y": 0.85,
+                "stress": 0.5134,
+                "zona": "Banda Derecha Sur"
+              }
+            ],
+            "zona_critica": "Normal",
+            "prioridad": 1,
+            "stress_max": 0.5818
+          },
+          "hermes_umbral_dinamico": 0.2364,
+          "hermes_confianza": "ALTA",
+          "hermes_status": "NOMINAL_GREEN",
+          "hermes_ndvi_fuente": "OPTICO_DIRECTO",
+          "pct_baja_ndvi": 20,
+          "focos_reales": [
+            {
+              "x": 0.77,
+              "y": 0.81,
+              "ndvi": 0.104
+            },
+            {
+              "x": 0.05,
+              "y": 0.06,
+              "ndvi": 0.157
+            },
+            {
+              "x": 0.23,
+              "y": 0.94,
+              "ndvi": 0.166
+            }
+          ],
+          "ndvi_2d": [
+            [
+              0.377197265625,
+              0.30224609375,
+              0.165771484375,
+              0.396728515625,
+              0.3193359375,
+              0.315673828125,
+              0.2354736328125,
+              0.0,
+              0.0,
+              0.1708984375,
+              0.17041015625
+            ],
+            [
+              0.383544921875,
+              0.26416015625,
+              0.2427978515625,
+              0.439453125,
+              0.34375,
+              0.34619140625,
+              0.360595703125,
+              0.314697265625,
+              0.10357666015625,
+              0.0,
+              0.0
+            ],
+            [
+              0.390869140625,
+              0.23046875,
+              0.341796875,
+              0.43701171875,
+              0.348876953125,
+              0.3359375,
+              0.356201171875,
+              0.42578125,
+              0.3505859375,
+              0.01357269287109375,
+              0.0
+            ],
+            [
+              0.416015625,
+              0.2335205078125,
+              0.39599609375,
+              0.446533203125,
+              0.395751953125,
+              0.321533203125,
+              0.383056640625,
+              0.4853515625,
+              0.5244140625,
+              0.429931640625,
+              0.07318115234375
+            ],
+            [
+              0.390625,
+              0.221923828125,
+              0.4306640625,
+              0.435302734375,
+              0.4375,
+              0.392578125,
+              0.460693359375,
+              0.52490234375,
+              0.54443359375,
+              0.52392578125,
+              0.442626953125
+            ],
+            [
+              0.2958984375,
+              0.2568359375,
+              0.465087890625,
+              0.423828125,
+              0.44384765625,
+              0.455322265625,
+              0.513671875,
+              0.53564453125,
+              0.52490234375,
+              0.515625,
+              0.50439453125
+            ],
+            [
+              0.2091064453125,
+              0.2374267578125,
+              0.466064453125,
+              0.45166015625,
+              0.461181640625,
+              0.49853515625,
+              0.5146484375,
+              0.51708984375,
+              0.5234375,
+              0.498291015625,
+              0.5068359375
+            ],
+            [
+              0.1571044921875,
+              0.27734375,
+              0.4541015625,
+              0.458251953125,
+              0.487060546875,
+              0.51220703125,
+              0.50732421875,
+              0.5205078125,
+              0.53173828125,
+              0.52197265625,
+              0.52001953125
+            ]
+          ],
+          "ndre": 0.399,
+          "ccci": 0.7308,
+          "bsi": -0.121,
+          "ndwi": 0.176
+        },
+        "2fa": {
+          "archivo": "heatmaps/heatmap_2fa.png",
+          "ndvi": 0.597,
+          "ipos": 0,
+          "semaforo": "verde",
+          "texto": "Cancha descansada",
+          "detalle": "Sin uso esta semana",
+          "gndvi": 0.551,
+          "n_status": "ok",
+          "n_rec": "Nitrógeno adecuado",
+          "prescripcion_operativa": "Cancha 2FA: Riego de 8mm antes de las 06:00 — deficit hidrico 62.5mm, ET0=12.1mm/dia",
+          "estado_detectado": "normal",
+          "zonas_estres": {
+            "nodos": [
+              {
+                "x": 0.25,
+                "y": 0.15,
+                "stress": 0.4535,
+                "zona": "Banda Izquierda Norte"
+              },
+              {
+                "x": 0.75,
+                "y": 0.15,
+                "stress": 0.4535,
+                "zona": "Banda Derecha Norte"
+              },
+              {
+                "x": 0.25,
+                "y": 0.5,
+                "stress": 0.5711,
+                "zona": "Pasillo Central Norte"
+              },
+              {
+                "x": 0.75,
+                "y": 0.5,
+                "stress": 0.5375,
+                "zona": "Pasillo Central Sur"
+              },
+              {
+                "x": 0.25,
+                "y": 0.85,
+                "stress": 0.5039,
+                "zona": "Banda Izquierda Sur"
+              },
+              {
+                "x": 0.75,
+                "y": 0.85,
+                "stress": 0.5039,
+                "zona": "Banda Derecha Sur"
+              }
+            ],
+            "zona_critica": "Normal",
+            "prioridad": 1,
+            "stress_max": 0.5711
+          },
+          "hermes_umbral_dinamico": 0.2044,
+          "hermes_confianza": "ALTA",
+          "hermes_status": "NOMINAL_GREEN",
+          "hermes_ndvi_fuente": "OPTICO_DIRECTO",
+          "pct_baja_ndvi": 10,
+          "focos_reales": [
+            {
+              "x": 0.04,
+              "y": 0.5,
+              "ndvi": 0.129
+            },
+            {
+              "x": 0.58,
+              "y": 0.72,
+              "ndvi": 0.196
+            },
+            {
+              "x": 0.58,
+              "y": 0.17,
+              "ndvi": 0.255
+            }
+          ],
+          "ndvi_2d": [
+            [
+              0.0,
+              0.5224609375,
+              0.60986328125,
+              0.5712890625,
+              0.564453125,
+              0.58642578125,
+              0.468505859375,
+              0.38037109375,
+              0.37109375,
+              0.3701171875,
+              0.3193359375,
+              0.296142578125,
+              0.332275390625
+            ],
+            [
+              0.06707763671875,
+              0.533203125,
+              0.58056640625,
+              0.52734375,
+              0.56201171875,
+              0.595703125,
+              0.414794921875,
+              0.27099609375,
+              0.268310546875,
+              0.3271484375,
+              0.382568359375,
+              0.37841796875,
+              0.431640625
+            ],
+            [
+              0.0259552001953125,
+              0.468505859375,
+              0.55419921875,
+              0.5361328125,
+              0.53564453125,
+              0.544921875,
+              0.352294921875,
+              0.1956787109375,
+              0.334228515625,
+              0.457275390625,
+              0.50244140625,
+              0.4853515625,
+              0.505859375
+            ],
+            [
+              0.06292724609375,
+              0.49853515625,
+              0.5830078125,
+              0.57470703125,
+              0.54345703125,
+              0.53564453125,
+              0.3447265625,
+              0.274169921875,
+              0.384765625,
+              0.472412109375,
+              0.54150390625,
+              0.509765625,
+              0.53564453125
+            ],
+            [
+              0.1290283203125,
+              0.5263671875,
+              0.5546875,
+              0.5419921875,
+              0.54150390625,
+              0.51513671875,
+              0.37109375,
+              0.313232421875,
+              0.427734375,
+              0.49267578125,
+              0.5283203125,
+              0.5087890625,
+              0.54345703125
+            ],
+            [
+              0.305419921875,
+              0.56640625,
+              0.54931640625,
+              0.5615234375,
+              0.59423828125,
+              0.455322265625,
+              0.292236328125,
+              0.2685546875,
+              0.417724609375,
+              0.4658203125,
+              0.52392578125,
+              0.515625,
+              0.53125
+            ],
+            [
+              0.31689453125,
+              0.6015625,
+              0.56640625,
+              0.53369140625,
+              0.59521484375,
+              0.4853515625,
+              0.3154296875,
+              0.28662109375,
+              0.386962890625,
+              0.416748046875,
+              0.50341796875,
+              0.5244140625,
+              0.51171875
+            ],
+            [
+              0.318359375,
+              0.603515625,
+              0.57958984375,
+              0.53173828125,
+              0.5556640625,
+              0.51171875,
+              0.36767578125,
+              0.25537109375,
+              0.37451171875,
+              0.45166015625,
+              0.50341796875,
+              0.51806640625,
+              0.52001953125
+            ],
+            [
+              0.470458984375,
+              0.5908203125,
+              0.564453125,
+              0.60107421875,
+              0.59326171875,
+              0.52490234375,
+              0.33642578125,
+              0.2587890625,
+              0.400146484375,
+              0.4873046875,
+              0.49462890625,
+              0.47021484375,
+              0.53466796875
+            ]
+          ],
+          "ndre": 0.471,
+          "ccci": 0.7889,
+          "bsi": -0.215,
+          "ndwi": 0.29
+        },
+        "4fa": {
+          "archivo": "heatmaps/heatmap_4fa.png",
+          "ndvi": 0.354,
+          "ipos": 0,
+          "semaforo": "verde",
+          "texto": "Cancha descansada",
+          "detalle": "Sin uso esta semana",
+          "gndvi": 0.338,
+          "n_status": "bajo",
+          "n_rec": "Fertilizar esta semana — déficit N moderado",
+          "prescripcion_operativa": "Cancha 4FA: Riego de 8mm antes de las 06:00 — deficit hidrico 62.5mm, ET0=12.1mm/dia",
+          "estado_detectado": "normal",
+          "zonas_estres": {
+            "nodos": [
+              {
+                "x": 0.25,
+                "y": 0.15,
+                "stress": 0.4433,
+                "zona": "Banda Izquierda Norte"
+              },
+              {
+                "x": 0.75,
+                "y": 0.15,
+                "stress": 0.4433,
+                "zona": "Banda Derecha Norte"
+              },
+              {
+                "x": 0.25,
+                "y": 0.5,
+                "stress": 0.5583,
+                "zona": "Pasillo Central Norte"
+              },
+              {
+                "x": 0.75,
+                "y": 0.5,
+                "stress": 0.5254,
+                "zona": "Pasillo Central Sur"
+              },
+              {
+                "x": 0.25,
+                "y": 0.85,
+                "stress": 0.4926,
+                "zona": "Banda Izquierda Sur"
+              },
+              {
+                "x": 0.75,
+                "y": 0.85,
+                "stress": 0.4926,
+                "zona": "Banda Derecha Sur"
+              }
+            ],
+            "zona_critica": "Normal",
+            "prioridad": 1,
+            "stress_max": 0.5583
+          },
+          "hermes_umbral_dinamico": 0.2534,
+          "hermes_confianza": "ALTA",
+          "hermes_status": "NOMINAL_GREEN",
+          "hermes_ndvi_fuente": "OPTICO_DIRECTO",
+          "pct_baja_ndvi": 49,
+          "focos_reales": [
+            {
+              "x": 0.41,
+              "y": 0.19,
+              "ndvi": 0.104
+            },
+            {
+              "x": 0.59,
+              "y": 0.81,
+              "ndvi": 0.113
+            },
+            {
+              "x": 0.14,
+              "y": 0.44,
+              "ndvi": 0.153
+            }
+          ],
+          "ndvi_2d": [
+            [
+              0.31982421875,
+              0.1839599609375,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.1904296875,
+              0.0997314453125,
+              0.318359375,
+              0.4599609375
+            ],
+            [
+              0.193115234375,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.112548828125,
+              0.1966552734375,
+              0.0,
+              0.260986328125,
+              0.49658203125
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.05010986328125,
+              0.0,
+              0.0,
+              0.2347412109375,
+              0.418212890625
+            ],
+            [
+              0.1798095703125,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0258941650390625,
+              0.06585693359375,
+              0.06390380859375,
+              0.214599609375,
+              0.28759765625
+            ],
+            [
+              0.327392578125,
+              0.1527099609375,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.25537109375,
+              0.08282470703125,
+              0.006103515625,
+              0.2174072265625,
+              0.31396484375
+            ],
+            [
+              0.3193359375,
+              0.315673828125,
+              0.2354736328125,
+              0.0,
+              0.0,
+              0.1708984375,
+              0.17041015625,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.34375,
+              0.34619140625,
+              0.360595703125,
+              0.314697265625,
+              0.10357666015625,
+              0.0,
+              0.0,
+              0.0,
+              0.051513671875,
+              0.0,
+              0.0
+            ],
+            [
+              0.348876953125,
+              0.3359375,
+              0.356201171875,
+              0.42578125,
+              0.3505859375,
+              0.01357269287109375,
+              0.0,
+              0.0,
+              0.08306884765625,
+              0.0,
+              0.0
+            ]
+          ],
+          "ndre": 0.252,
+          "ccci": 0.7119,
+          "bsi": -0.019,
+          "ndwi": 0.051
+        },
+        "6fa": {
+          "archivo": "heatmaps/heatmap_6fa.png",
+          "ndvi": 0.37,
+          "ipos": 0,
+          "semaforo": "verde",
+          "texto": "Cancha descansada",
+          "detalle": "Sin uso esta semana",
+          "gndvi": 0.35,
+          "n_status": "bajo",
+          "n_rec": "Fertilizar esta semana — déficit N moderado",
+          "prescripcion_operativa": "Cancha 6FA: Riego de 8mm antes de las 06:00 — deficit hidrico 62.5mm, ET0=12.1mm/dia",
+          "estado_detectado": "normal",
+          "zonas_estres": {
+            "nodos": [
+              {
+                "x": 0.25,
+                "y": 0.15,
+                "stress": 0.4369,
+                "zona": "Banda Izquierda Norte"
+              },
+              {
+                "x": 0.75,
+                "y": 0.15,
+                "stress": 0.4369,
+                "zona": "Banda Derecha Norte"
+              },
+              {
+                "x": 0.25,
+                "y": 0.5,
+                "stress": 0.5501,
+                "zona": "Pasillo Central Norte"
+              },
+              {
+                "x": 0.75,
+                "y": 0.5,
+                "stress": 0.5178,
+                "zona": "Pasillo Central Sur"
+              },
+              {
+                "x": 0.25,
+                "y": 0.85,
+                "stress": 0.4854,
+                "zona": "Banda Izquierda Sur"
+              },
+              {
+                "x": 0.75,
+                "y": 0.85,
+                "stress": 0.4854,
+                "zona": "Banda Derecha Sur"
+              }
+            ],
+            "zona_critica": "Normal",
+            "prioridad": 1,
+            "stress_max": 0.5501
+          },
+          "hermes_umbral_dinamico": 0.2844,
+          "hermes_confianza": "ALTA",
+          "hermes_status": "NOMINAL_GREEN",
+          "hermes_ndvi_fuente": "OPTICO_DIRECTO",
+          "pct_baja_ndvi": 67,
+          "focos_reales": [
+            {
+              "x": 0.41,
+              "y": 0.81,
+              "ndvi": 0.112
+            },
+            {
+              "x": 0.77,
+              "y": 0.19,
+              "ndvi": 0.113
+            },
+            {
+              "x": 0.5,
+              "y": 0.56,
+              "ndvi": 0.114
+            }
+          ],
+          "ndvi_2d": [
+            [
+              0.051513671875,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.31640625,
+              0.301513671875,
+              0.033721923828125,
+              0.0,
+              0.04962158203125,
+              0.1923828125
+            ],
+            [
+              0.08306884765625,
+              0.0,
+              0.0,
+              0.115966796875,
+              0.11163330078125,
+              0.2379150390625,
+              0.260986328125,
+              0.2139892578125,
+              0.0,
+              0.0,
+              0.1270751953125
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.1964111328125,
+              0.2998046875,
+              0.261474609375,
+              0.0,
+              0.0,
+              0.07171630859375
+            ],
+            [
+              0.0,
+              0.0,
+              0.0161895751953125,
+              0.0,
+              0.0,
+              0.1141357421875,
+              0.349365234375,
+              0.196533203125,
+              0.0382080078125,
+              0.0,
+              0.16015625
+            ],
+            [
+              0.2095947265625,
+              0.0,
+              0.0,
+              0.0,
+              0.028656005859375,
+              0.260009765625,
+              0.3515625,
+              0.25927734375,
+              0.17822265625,
+              0.0,
+              0.1844482421875
+            ],
+            [
+              0.490966796875,
+              0.2105712890625,
+              0.0,
+              0.0,
+              0.236572265625,
+              0.289306640625,
+              0.3466796875,
+              0.306396484375,
+              0.187255859375,
+              0.13330078125,
+              0.234130859375
+            ],
+            [
+              0.50146484375,
+              0.45166015625,
+              0.293212890625,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.08306884765625,
+              0.11334228515625,
+              0.0,
+              0.0
+            ],
+            [
+              0.458251953125,
+              0.499755859375,
+              0.513671875,
+              0.323486328125,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "ndre": 0.268,
+          "ccci": 0.7243,
+          "bsi": -0.042,
+          "ndwi": 0.085
+        },
+        "7fa": {
+          "archivo": "heatmaps/heatmap_7fa.png",
+          "ndvi": 0.367,
+          "ipos": 0,
+          "semaforo": "verde",
+          "texto": "Cancha descansada",
+          "detalle": "Sin uso esta semana",
+          "gndvi": 0.353,
+          "n_status": "bajo",
+          "n_rec": "Fertilizar esta semana — déficit N moderado",
+          "prescripcion_operativa": "Cancha 7FA: Riego de 8mm antes de las 06:00 — deficit hidrico 62.5mm, ET0=12.1mm/dia",
+          "estado_detectado": "normal",
+          "zonas_estres": {
+            "nodos": [
+              {
+                "x": 0.25,
+                "y": 0.15,
+                "stress": 0.4189,
+                "zona": "Banda Izquierda Norte"
+              },
+              {
+                "x": 0.75,
+                "y": 0.15,
+                "stress": 0.4189,
+                "zona": "Banda Derecha Norte"
+              },
+              {
+                "x": 0.25,
+                "y": 0.5,
+                "stress": 0.5275,
+                "zona": "Pasillo Central Norte"
+              },
+              {
+                "x": 0.75,
+                "y": 0.5,
+                "stress": 0.4965,
+                "zona": "Pasillo Central Sur"
+              },
+              {
+                "x": 0.25,
+                "y": 0.85,
+                "stress": 0.4655,
+                "zona": "Banda Izquierda Sur"
+              },
+              {
+                "x": 0.75,
+                "y": 0.85,
+                "stress": 0.4655,
+                "zona": "Banda Derecha Sur"
+              }
+            ],
+            "zona_critica": "Normal",
+            "prioridad": 1,
+            "stress_max": 0.5275
+          },
+          "hermes_umbral_dinamico": 0.3724,
+          "hermes_confianza": "ALTA",
+          "hermes_status": "NOMINAL_GREEN",
+          "hermes_ndvi_fuente": "OPTICO_DIRECTO",
+          "pct_baja_ndvi": 89,
+          "focos_reales": [
+            {
+              "x": 0.38,
+              "y": 0.56,
+              "ndvi": 0.103
+            },
+            {
+              "x": 0.46,
+              "y": 0.19,
+              "ndvi": 0.109
+            },
+            {
+              "x": 0.38,
+              "y": 0.44,
+              "ndvi": 0.112
+            }
+          ],
+          "ndvi_2d": [
+            [
+              0.0208587646484375,
+              0.185302734375,
+              0.0,
+              0.0,
+              0.0,
+              0.294677734375,
+              0.274658203125,
+              0.05828857421875,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.04962158203125,
+              0.1923828125,
+              0.0,
+              0.0,
+              0.1478271484375,
+              0.1541748046875,
+              0.2052001953125,
+              0.1204833984375,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.1270751953125,
+              0.0,
+              0.12359619140625,
+              0.1312255859375,
+              0.0,
+              0.0,
+              0.06304931640625,
+              0.0,
+              0.0,
+              0.0207977294921875,
+              0.0
+            ],
+            [
+              0.0,
+              0.07171630859375,
+              0.04931640625,
+              0.20458984375,
+              0.10296630859375,
+              0.0,
+              0.0,
+              0.0,
+              0.037994384765625,
+              0.146484375,
+              0.0283203125,
+              0.0
+            ],
+            [
+              0.0,
+              0.16015625,
+              0.2020263671875,
+              0.06939697265625,
+              0.11181640625,
+              0.1180419921875,
+              0.0,
+              0.0,
+              0.349853515625,
+              0.2919921875,
+              0.049346923828125,
+              0.07391357421875
+            ],
+            [
+              0.0,
+              0.1844482421875,
+              0.0185089111328125,
+              0.0,
+              0.0,
+              0.1446533203125,
+              0.165283203125,
+              0.136474609375,
+              0.31494140625,
+              0.19775390625,
+              0.0,
+              0.096923828125
+            ],
+            [
+              0.13330078125,
+              0.234130859375,
+              0.0,
+              0.04833984375,
+              0.054962158203125,
+              0.10894775390625,
+              0.289306640625,
+              0.2724609375,
+              0.125,
+              0.254150390625,
+              0.07196044921875,
+              0.0633544921875
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0299835205078125,
+              0.1365966796875,
+              0.349365234375,
+              0.3134765625,
+              0.0377197265625,
+              0.0,
+              0.1998291015625,
+              0.14208984375
+            ]
+          ],
+          "ndre": 0.257,
+          "ccci": 0.7003,
+          "bsi": -0.045,
+          "ndwi": 0.09
+        },
+        "10fa": {
+          "archivo": "heatmaps/heatmap_10fa.png",
+          "ndvi": 0.456,
+          "ipos": 0,
+          "semaforo": "verde",
+          "texto": "Cancha descansada",
+          "detalle": "Sin uso esta semana",
+          "gndvi": 0.423,
+          "n_status": "borderline",
+          "n_rec": "Fertilización preventiva recomendable",
+          "prescripcion_operativa": "Cancha 10FA: Riego de 8mm antes de las 06:00 — deficit hidrico 62.5mm, ET0=12.1mm/dia",
+          "estado_detectado": "normal",
+          "zonas_estres": {
+            "nodos": [
+              {
+                "x": 0.25,
+                "y": 0.15,
+                "stress": 0.4101,
+                "zona": "Banda Izquierda Norte"
+              },
+              {
+                "x": 0.75,
+                "y": 0.15,
+                "stress": 0.4101,
+                "zona": "Banda Derecha Norte"
+              },
+              {
+                "x": 0.25,
+                "y": 0.5,
+                "stress": 0.5164,
+                "zona": "Pasillo Central Norte"
+              },
+              {
+                "x": 0.75,
+                "y": 0.5,
+                "stress": 0.486,
+                "zona": "Pasillo Central Sur"
+              },
+              {
+                "x": 0.25,
+                "y": 0.85,
+                "stress": 0.4557,
+                "zona": "Banda Izquierda Sur"
+              },
+              {
+                "x": 0.75,
+                "y": 0.85,
+                "stress": 0.4557,
+                "zona": "Banda Derecha Sur"
+              }
+            ],
+            "zona_critica": "Normal",
+            "prioridad": 1,
+            "stress_max": 0.5164
+          },
+          "hermes_umbral_dinamico": 0.4134,
+          "hermes_confianza": "ALTA",
+          "hermes_status": "NOMINAL_GREEN",
+          "hermes_ndvi_fuente": "OPTICO_DIRECTO",
+          "pct_baja_ndvi": 49,
+          "focos_reales": [
+            {
+              "x": 0.21,
+              "y": 0.81,
+              "ndvi": 0.103
+            },
+            {
+              "x": 0.54,
+              "y": 0.44,
+              "ndvi": 0.106
+            },
+            {
+              "x": 0.71,
+              "y": 0.31,
+              "ndvi": 0.108
+            }
+          ],
+          "ndvi_2d": [
+            [
+              0.269287109375,
+              0.490478515625,
+              0.1622314453125,
+              0.0,
+              0.1759033203125,
+              0.36328125,
+              0.348388671875,
+              0.044586181640625,
+              0.0,
+              0.0,
+              0.226318359375,
+              0.1873779296875
+            ],
+            [
+              0.32666015625,
+              0.357177734375,
+              0.10321044921875,
+              0.01103973388671875,
+              0.26416015625,
+              0.33203125,
+              0.22021484375,
+              0.0,
+              0.0,
+              0.0,
+              0.0118408203125,
+              0.0
+            ],
+            [
+              0.402099609375,
+              0.377197265625,
+              0.283935546875,
+              0.28759765625,
+              0.383544921875,
+              0.2418212890625,
+              0.07049560546875,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.372314453125,
+              0.334716796875,
+              0.3154296875,
+              0.36962890625,
+              0.3388671875,
+              0.030853271484375,
+              0.08160400390625,
+              0.2666015625,
+              0.060150146484375,
+              0.0,
+              0.0,
+              0.05078125
+            ],
+            [
+              0.427490234375,
+              0.4140625,
+              0.41748046875,
+              0.47021484375,
+              0.443115234375,
+              0.28662109375,
+              0.10577392578125,
+              0.2496337890625,
+              0.0012769699096679688,
+              0.0,
+              0.025726318359375,
+              0.177001953125
+            ],
+            [
+              0.2200927734375,
+              0.41796875,
+              0.52685546875,
+              0.489501953125,
+              0.262939453125,
+              0.335205078125,
+              0.29345703125,
+              0.292724609375,
+              0.107666015625,
+              0.293212890625,
+              0.354736328125,
+              0.2056884765625
+            ],
+            [
+              0.0214996337890625,
+              0.397705078125,
+              0.53076171875,
+              0.30810546875,
+              0.0,
+              0.1861572265625,
+              0.3623046875,
+              0.241455078125,
+              0.13134765625,
+              0.2498779296875,
+              0.3818359375,
+              0.240966796875
+            ],
+            [
+              0.17236328125,
+              0.5146484375,
+              0.448486328125,
+              0.242919921875,
+              0.03729248046875,
+              0.31884765625,
+              0.50439453125,
+              0.331787109375,
+              0.2119140625,
+              0.155517578125,
+              0.218994140625,
+              0.33251953125
+            ]
+          ],
+          "ndre": 0.346,
+          "ccci": 0.7588,
+          "bsi": -0.1,
+          "ndwi": 0.154
+        },
+        "1fp": {
+          "archivo": "heatmaps/heatmap_1fp.png",
+          "ndvi": 0.617,
+          "ipos": 0,
+          "semaforo": "verde",
+          "texto": "Cancha descansada",
+          "detalle": "Primer equipo — sin carga esta semana",
+          "gndvi": 0.569,
+          "n_status": "ok",
+          "n_rec": "Nitrógeno adecuado",
+          "prescripcion_operativa": "Cancha 1FP: Riego de 8mm antes de las 06:00 — deficit hidrico 62.5mm, ET0=12.1mm/dia",
+          "estado_detectado": "normal",
+          "zonas_estres": {
+            "nodos": [
+              {
+                "x": 0.25,
+                "y": 0.15,
+                "stress": 0.445,
+                "zona": "Banda Izquierda Norte"
+              },
+              {
+                "x": 0.75,
+                "y": 0.15,
+                "stress": 0.445,
+                "zona": "Banda Derecha Norte"
+              },
+              {
+                "x": 0.25,
+                "y": 0.5,
+                "stress": 0.5603,
+                "zona": "Pasillo Central Norte"
+              },
+              {
+                "x": 0.75,
+                "y": 0.5,
+                "stress": 0.5274,
+                "zona": "Pasillo Central Sur"
+              },
+              {
+                "x": 0.25,
+                "y": 0.85,
+                "stress": 0.4944,
+                "zona": "Banda Izquierda Sur"
+              },
+              {
+                "x": 0.75,
+                "y": 0.85,
+                "stress": 0.4944,
+                "zona": "Banda Derecha Sur"
+              }
+            ],
+            "zona_critica": "Normal",
+            "prioridad": 1,
+            "stress_max": 0.5603
+          },
+          "hermes_umbral_dinamico": 0.2454,
+          "hermes_confianza": "ALTA",
+          "hermes_status": "NOMINAL_GREEN",
+          "hermes_ndvi_fuente": "OPTICO_DIRECTO",
+          "pct_baja_ndvi": 10,
+          "focos_reales": [
+            {
+              "x": 0.81,
+              "y": 0.83,
+              "ndvi": 0.196
+            },
+            {
+              "x": 0.58,
+              "y": 0.28,
+              "ndvi": 0.199
+            },
+            {
+              "x": 0.88,
+              "y": 0.83,
+              "ndvi": 0.219
+            }
+          ],
+          "ndvi_2d": [
+            [
+              0.458984375,
+              0.5380859375,
+              0.46240234375,
+              0.556640625,
+              0.5634765625,
+              0.47705078125,
+              0.273193359375,
+              0.294189453125,
+              0.43408203125,
+              0.392578125,
+              0.2474365234375,
+              0.25341796875,
+              0.351318359375
+            ],
+            [
+              0.53369140625,
+              0.50537109375,
+              0.482666015625,
+              0.5537109375,
+              0.5419921875,
+              0.52392578125,
+              0.386474609375,
+              0.352294921875,
+              0.33056640625,
+              0.328369140625,
+              0.19580078125,
+              0.218505859375,
+              0.282958984375
+            ],
+            [
+              0.5732421875,
+              0.521484375,
+              0.5009765625,
+              0.56494140625,
+              0.5458984375,
+              0.5693359375,
+              0.5576171875,
+              0.50830078125,
+              0.373779296875,
+              0.4208984375,
+              0.418212890625,
+              0.393798828125,
+              0.433349609375
+            ],
+            [
+              0.603515625,
+              0.544921875,
+              0.5244140625,
+              0.5859375,
+              0.53515625,
+              0.541015625,
+              0.55810546875,
+              0.560546875,
+              0.51171875,
+              0.54931640625,
+              0.5947265625,
+              0.59375,
+              0.5654296875
+            ],
+            [
+              0.5849609375,
+              0.5107421875,
+              0.52734375,
+              0.59619140625,
+              0.56494140625,
+              0.56005859375,
+              0.5556640625,
+              0.55224609375,
+              0.544921875,
+              0.53759765625,
+              0.5595703125,
+              0.5869140625,
+              0.564453125
+            ],
+            [
+              0.6044921875,
+              0.517578125,
+              0.537109375,
+              0.62158203125,
+              0.6396484375,
+              0.6064453125,
+              0.46923828125,
+              0.410888671875,
+              0.432373046875,
+              0.46435546875,
+              0.47021484375,
+              0.5283203125,
+              0.50439453125
+            ],
+            [
+              0.63330078125,
+              0.546875,
+              0.56884765625,
+              0.61376953125,
+              0.560546875,
+              0.449462890625,
+              0.293212890625,
+              0.19873046875,
+              0.26318359375,
+              0.326416015625,
+              0.41259765625,
+              0.430419921875,
+              0.29150390625
+            ],
+            [
+              0.62548828125,
+              0.56982421875,
+              0.6103515625,
+              0.62451171875,
+              0.56787109375,
+              0.443603515625,
+              0.36474609375,
+              0.343994140625,
+              0.379150390625,
+              0.341796875,
+              0.4296875,
+              0.40185546875,
+              0.2303466796875
+            ],
+            [
+              0.63330078125,
+              0.5712890625,
+              0.6376953125,
+              0.6376953125,
+              0.55859375,
+              0.52685546875,
+              0.48876953125,
+              0.50830078125,
+              0.5302734375,
+              0.470947265625,
+              0.492919921875,
+              0.51123046875,
+              0.441650390625
+            ]
+          ],
+          "ndre": 0.493,
+          "ccci": 0.799,
+          "bsi": -0.225,
+          "ndwi": 0.299
+        },
+        "2fp": {
+          "archivo": "heatmaps/heatmap_2fp.png",
+          "ndvi": 0.387,
+          "ipos": 0,
+          "semaforo": "verde",
+          "texto": "Cancha descansada",
+          "detalle": "Primer equipo — sin carga esta semana",
+          "gndvi": 0.367,
+          "n_status": "bajo",
+          "n_rec": "Fertilizar esta semana — déficit N moderado",
+          "prescripcion_operativa": "Cancha 2FP: Riego de 8mm antes de las 06:00 — deficit hidrico 62.5mm, ET0=12.1mm/dia",
+          "estado_detectado": "normal",
+          "zonas_estres": {
+            "nodos": [
+              {
+                "x": 0.25,
+                "y": 0.15,
+                "stress": 0.456,
+                "zona": "Banda Izquierda Norte"
+              },
+              {
+                "x": 0.75,
+                "y": 0.15,
+                "stress": 0.456,
+                "zona": "Banda Derecha Norte"
+              },
+              {
+                "x": 0.25,
+                "y": 0.5,
+                "stress": 0.5742,
+                "zona": "Pasillo Central Norte"
+              },
+              {
+                "x": 0.75,
+                "y": 0.5,
+                "stress": 0.5404,
+                "zona": "Pasillo Central Sur"
+              },
+              {
+                "x": 0.25,
+                "y": 0.85,
+                "stress": 0.5067,
+                "zona": "Banda Izquierda Sur"
+              },
+              {
+                "x": 0.75,
+                "y": 0.85,
+                "stress": 0.5067,
+                "zona": "Banda Derecha Sur"
+              }
+            ],
+            "zona_critica": "Normal",
+            "prioridad": 1,
+            "stress_max": 0.5742
+          },
+          "hermes_umbral_dinamico": 0.1924,
+          "hermes_confianza": "ALTA",
+          "hermes_status": "NOMINAL_GREEN",
+          "hermes_ndvi_fuente": "OPTICO_DIRECTO",
+          "pct_baja_ndvi": 35,
+          "focos_reales": [
+            {
+              "x": 0.27,
+              "y": 0.39,
+              "ndvi": 0.133
+            },
+            {
+              "x": 0.27,
+              "y": 0.17,
+              "ndvi": 0.156
+            },
+            {
+              "x": 0.27,
+              "y": 0.28,
+              "ndvi": 0.16
+            }
+          ],
+          "ndvi_2d": [
+            [
+              0.459228515625,
+              0.276611328125,
+              0.01092529296875,
+              0.0262603759765625,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.003875732421875,
+              0.0,
+              0.275390625,
+              0.50634765625,
+              0.54345703125
+            ],
+            [
+              0.351318359375,
+              0.2626953125,
+              0.016998291015625,
+              0.034332275390625,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0039520263671875,
+              0.28173828125,
+              0.54638671875,
+              0.54833984375
+            ],
+            [
+              0.282958984375,
+              0.267333984375,
+              0.046630859375,
+              0.0187835693359375,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.03338623046875,
+              0.304931640625,
+              0.5390625,
+              0.53125
+            ],
+            [
+              0.433349609375,
+              0.419189453125,
+              0.171142578125,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.00811004638671875,
+              0.322021484375,
+              0.498291015625,
+              0.51708984375
+            ],
+            [
+              0.5654296875,
+              0.52197265625,
+              0.350830078125,
+              0.0657958984375,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.00959014892578125,
+              0.0,
+              0.318115234375,
+              0.480712890625,
+              0.51318359375
+            ],
+            [
+              0.564453125,
+              0.5361328125,
+              0.3681640625,
+              0.1334228515625,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0079345703125,
+              0.30126953125,
+              0.49658203125,
+              0.50439453125
+            ],
+            [
+              0.50439453125,
+              0.410400390625,
+              0.2626953125,
+              0.1595458984375,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0517578125,
+              0.275390625,
+              0.474609375,
+              0.4951171875
+            ],
+            [
+              0.29150390625,
+              0.167724609375,
+              0.165283203125,
+              0.1558837890625,
+              0.030303955078125,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.06842041015625,
+              0.33642578125,
+              0.50439453125,
+              0.493408203125
+            ],
+            [
+              0.2303466796875,
+              0.1717529296875,
+              0.1744384765625,
+              0.1639404296875,
+              0.0985107421875,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.06085205078125,
+              0.3984375,
+              0.5068359375,
+              0.4931640625
+            ]
+          ],
+          "ndre": 0.297,
+          "ccci": 0.7674,
+          "bsi": -0.061,
+          "ndwi": 0.105
+        },
+        "amalfitani": {
+          "archivo": "heatmaps/heatmap_amalfitani.png",
+          "ndvi": 0.297,
+          "detalle": "Campo principal — buen estado",
+          "gndvi": 0.146,
+          "n_status": "grave",
+          "n_rec": "Fertilizar URGENTE — deficiencia N grave",
+          "estado_detectado": "normal",
+          "zonas_estres": {
+            "nodos": [
+              {
+                "x": 0.25,
+                "y": 0.15,
+                "stress": 0.5191,
+                "zona": "Banda Izquierda Norte"
+              },
+              {
+                "x": 0.75,
+                "y": 0.15,
+                "stress": 0.482,
+                "zona": "Banda Derecha Norte"
+              },
+              {
+                "x": 0.25,
+                "y": 0.5,
+                "stress": 0.7415,
+                "zona": "Pasillo Central Norte"
+              },
+              {
+                "x": 0.75,
+                "y": 0.5,
+                "stress": 0.7045,
+                "zona": "Pasillo Central Sur"
+              },
+              {
+                "x": 0.25,
+                "y": 0.85,
+                "stress": 0.5562,
+                "zona": "Banda Izquierda Sur"
+              },
+              {
+                "x": 0.75,
+                "y": 0.85,
+                "stress": 0.5191,
+                "zona": "Banda Derecha Sur"
+              }
+            ],
+            "zona_critica": "Pasillo Central",
+            "prioridad": 5,
+            "stress_max": 0.7415,
+            "fuente": "synthetic-fallback"
+          },
+          "hermes_umbral_dinamico": 0.1184,
+          "hermes_confianza": "ALTA",
+          "hermes_status": "NOMINAL_GREEN",
+          "hermes_ndvi_fuente": "OPTICO_DIRECTO",
+          "pct_baja_ndvi": 0,
+          "focos_reales": [],
+          "ndvi_2d": [
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              0.0,
+              0.0
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              0.0,
+              0.0
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "ndre": 0.14,
+          "ccci": 0.4714,
+          "prescripcion_operativa": "AMALFITANI: CRÍTICO — NDVI=0.168 bajo mínimo — reducir carga y regar",
+          "bsi": 0.022,
+          "ndwi": 0.009
+        },
+        "poli": {
+          "archivo": "heatmaps/heatmap_poli.png",
+          "ndvi": null,
+          "insar": 0.85,
+          "detalle": "Básquet — estrés estructural",
+          "estado_detectado": "INDETERMINADO",
+          "zonas_estres": null,
+          "prescripcion_operativa": "POLI: Sin imagen óptica disponible — monitoreo en curso"
+        },
+        "poli_f11": {
+          "archivo": "heatmaps/heatmap_poli_f11.png",
+          "ndvi": 0.172,
+          "detalle": "Futbol 11 — Polideportivo Feijoo",
+          "gndvi": 0.18,
+          "n_status": "grave",
+          "n_rec": "Fertilizar URGENTE — deficiencia N grave",
+          "estado_detectado": "normal",
+          "zonas_estres": {
+            "nodos": [
+              {
+                "x": 0.25,
+                "y": 0.15,
+                "stress": 0.4211,
+                "zona": "Banda Izquierda Norte"
+              },
+              {
+                "x": 0.75,
+                "y": 0.15,
+                "stress": 0.391,
+                "zona": "Banda Derecha Norte"
+              },
+              {
+                "x": 0.25,
+                "y": 0.5,
+                "stress": 0.6015,
+                "zona": "Pasillo Central Norte"
+              },
+              {
+                "x": 0.75,
+                "y": 0.5,
+                "stress": 0.5715,
+                "zona": "Pasillo Central Sur"
+              },
+              {
+                "x": 0.25,
+                "y": 0.85,
+                "stress": 0.4512,
+                "zona": "Banda Izquierda Sur"
+              },
+              {
+                "x": 0.75,
+                "y": 0.85,
+                "stress": 0.4211,
+                "zona": "Banda Derecha Sur"
+              }
+            ],
+            "zona_critica": "Pasillo Central",
+            "prioridad": 5,
+            "stress_max": 0.6015,
+            "fuente": "synthetic-fallback"
+          },
+          "hermes_umbral_dinamico": 0.2094,
+          "hermes_confianza": "ALTA",
+          "hermes_status": "NOMINAL_GREEN",
+          "hermes_ndvi_fuente": "OPTICO_DIRECTO",
+          "pct_baja_ndvi": 0,
+          "focos_reales": [],
+          "ndvi_2d": [
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "ndre": 0.136,
+          "ccci": 0.7907,
+          "prescripcion_operativa": "POLI F11: Normal — NDVI=0.259 — sin intervención urgente",
+          "bsi": 0.005,
+          "ndwi": 0.013
+        },
+        "poli_f8a": {
+          "archivo": "heatmaps/heatmap_poli_f8a.png",
+          "ndvi": 0.335,
+          "detalle": "Futbol 8A — Polideportivo Feijoo",
+          "gndvi": 0.312,
+          "n_status": "bajo",
+          "n_rec": "Fertilizar esta semana — déficit N moderado",
+          "estado_detectado": "normal",
+          "zonas_estres": {
+            "nodos": [
+              {
+                "x": 0.25,
+                "y": 0.15,
+                "stress": 0.4835,
+                "zona": "Banda Izquierda Norte"
+              },
+              {
+                "x": 0.75,
+                "y": 0.15,
+                "stress": 0.449,
+                "zona": "Banda Derecha Norte"
+              },
+              {
+                "x": 0.25,
+                "y": 0.5,
+                "stress": 0.6908,
+                "zona": "Pasillo Central Norte"
+              },
+              {
+                "x": 0.75,
+                "y": 0.5,
+                "stress": 0.6562,
+                "zona": "Pasillo Central Sur"
+              },
+              {
+                "x": 0.25,
+                "y": 0.85,
+                "stress": 0.5181,
+                "zona": "Banda Izquierda Sur"
+              },
+              {
+                "x": 0.75,
+                "y": 0.85,
+                "stress": 0.4835,
+                "zona": "Banda Derecha Sur"
+              }
+            ],
+            "zona_critica": "Pasillo Central",
+            "prioridad": 5,
+            "stress_max": 0.6908,
+            "fuente": "synthetic-fallback"
+          },
+          "hermes_umbral_dinamico": 0.1514,
+          "hermes_confianza": "ALTA",
+          "hermes_status": "NOMINAL_GREEN",
+          "hermes_ndvi_fuente": "OPTICO_DIRECTO",
+          "pct_baja_ndvi": 0,
+          "focos_reales": [],
+          "ndvi_2d": [
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ],
+            [
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN,
+              NaN
+            ]
+          ],
+          "ndre": 0.064,
+          "ccci": 0.3184,
+          "prescripcion_operativa": "POLI F8A: Normal — NDVI=0.201 — sin intervención urgente",
+          "bsi": 0.059,
+          "ndwi": -0.044
+        },
+        "poli_f8b": {
+          "archivo": "heatmaps/heatmap_poli_f8b.png",
+          "ndvi": 0.095,
+          "detalle": "Futbol 8B — Polideportivo Feijoo",
+          "gndvi": 0.123,
+          "n_status": "grave",
+          "n_rec": "Fertilizar URGENTE — deficiencia N grave",
+          "estado_detectado": "normal",
+          "zonas_estres": {
+            "nodos": [
+              {
+                "x": 0.25,
+                "y": 0.15,
+                "stress": 0.4275,
+                "zona": "Banda Izquierda Norte"
+              },
+              {
+                "x": 0.75,
+                "y": 0.15,
+                "stress": 0.397,
+                "zona": "Banda Derecha Norte"
+              },
+              {
+                "x": 0.25,
+                "y": 0.5,
+                "stress": 0.6108,
+                "zona": "Pasillo Central Norte"
+              },
+              {
+                "x": 0.75,
+                "y": 0.5,
+                "stress": 0.5802,
+                "zona": "Pasillo Central Sur"
+              },
+              {
+                "x": 0.25,
+                "y": 0.85,
+                "stress": 0.4581,
+                "zona": "Banda Izquierda Sur"
+              },
+              {
+                "x": 0.75,
+                "y": 0.85,
+                "stress": 0.4275,
+                "zona": "Banda Derecha Sur"
+              }
+            ],
+            "zona_critica": "Pasillo Central",
+            "prioridad": 5,
+            "stress_max": 0.6108,
+            "fuente": "synthetic-fallback"
+          },
+          "hermes_umbral_dinamico": 0.2034,
+          "hermes_confianza": "ALTA",
+          "hermes_status": "NOMINAL_GREEN",
+          "hermes_ndvi_fuente": "OPTICO_DIRECTO",
+          "pct_baja_ndvi": 0,
+          "focos_reales": [],
+          "ndvi_2d": [
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "ndre": 0.056,
+          "ccci": 0.5895,
+          "prescripcion_operativa": "POLI F8B: Normal — NDVI=0.253 — sin intervención urgente",
+          "bsi": 0.064,
+          "ndwi": -0.065
+        },
+        "poli_hockey": {
+          "archivo": "heatmaps/heatmap_poli_hockey.png",
+          "ndvi": 0.139,
+          "detalle": "Hockey — Polideportivo Feijoo",
+          "gndvi": 0.145,
+          "n_status": "grave",
+          "n_rec": "Fertilizar URGENTE — deficiencia N grave",
+          "estado_detectado": "normal",
+          "zonas_estres": {
+            "nodos": [
+              {
+                "x": 0.25,
+                "y": 0.15,
+                "stress": 0.5083,
+                "zona": "Banda Izquierda Norte"
+              },
+              {
+                "x": 0.75,
+                "y": 0.15,
+                "stress": 0.472,
+                "zona": "Banda Derecha Norte"
+              },
+              {
+                "x": 0.25,
+                "y": 0.5,
+                "stress": 0.7262,
+                "zona": "Pasillo Central Norte"
+              },
+              {
+                "x": 0.75,
+                "y": 0.5,
+                "stress": 0.6898,
+                "zona": "Pasillo Central Sur"
+              },
+              {
+                "x": 0.25,
+                "y": 0.85,
+                "stress": 0.5446,
+                "zona": "Banda Izquierda Sur"
+              },
+              {
+                "x": 0.75,
+                "y": 0.85,
+                "stress": 0.5083,
+                "zona": "Banda Derecha Sur"
+              }
+            ],
+            "zona_critica": "Pasillo Central",
+            "prioridad": 5,
+            "stress_max": 0.7262,
+            "fuente": "synthetic-fallback"
+          },
+          "hermes_umbral_dinamico": 0.1284,
+          "hermes_confianza": "ALTA",
+          "hermes_status": "NOMINAL_GREEN",
+          "hermes_ndvi_fuente": "OPTICO_DIRECTO",
+          "pct_baja_ndvi": 0,
+          "focos_reales": [],
+          "ndvi_2d": [
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.037841796875,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "ndre": 0.115,
+          "ccci": 0.8273,
+          "prescripcion_operativa": "POLI HOCKEY: CRÍTICO — NDVI=0.178 bajo mínimo — reducir carga y regar",
+          "bsi": 0.004,
+          "ndwi": 0.017
+        },
+        "poli_tenis1": {
+          "hermes_umbral_dinamico": 0.0,
+          "hermes_confianza": "BAJA",
+          "hermes_status": "INDETERMINADO",
+          "hermes_ndvi_fuente": "SIN_DATO",
+          "estado_detectado": "INDETERMINADO",
+          "zonas_estres": null,
+          "prescripcion_operativa": "POLI TENIS1: Sin imagen óptica disponible — monitoreo en curso"
+        },
+        "poli_tenis2": {
+          "hermes_umbral_dinamico": 0.0,
+          "hermes_confianza": "BAJA",
+          "hermes_status": "INDETERMINADO",
+          "hermes_ndvi_fuente": "SIN_DATO",
+          "estado_detectado": "INDETERMINADO",
+          "zonas_estres": null,
+          "prescripcion_operativa": "POLI TENIS2: Sin imagen óptica disponible — monitoreo en curso"
+        },
+        "poli_basquet": {
+          "hermes_umbral_dinamico": 0.0,
+          "hermes_confianza": "BAJA",
+          "hermes_status": "INDETERMINADO",
+          "hermes_ndvi_fuente": "SIN_DATO",
+          "estado_detectado": "INDETERMINADO",
+          "zonas_estres": null,
+          "prescripcion_operativa": "POLI BASQUET: Sin imagen óptica disponible — monitoreo en curso"
+        }
+      },
+      "heatmaps_meta": {
+        "fuente": "sentinel-2-l2a · Planetary Computer · 2026-12-25 · nub 59%",
+        "semana": "2026-12-25",
+        "updated_at": "2026-12-26T11:34:05Z"
+      }
+    },
+    "juan": {
+      "nombre": "Juan González",
+      "tipo": "intendente",
+      "sectores": [
+        "canchero",
+        "agro",
+        "poli"
+      ],
+      "sort_by_score": true,
+      "resumen_ejecutivo": [
+        "2 sectores en rojo: Poli Básquet (InSAR 0.85 mm) y 4FA — acción urgente esta semana.",
+        "Sistema solar al 71% de eficiencia — 13 paneles en falla, pérdida de 4.2 kWp activa.",
+        "Área agronómica estable (NDVI 0.58). Complejo acuático y estadio sin intervención inmediata."
+      ],
+      "presupuesto_urgente": {
+        "moneda": "ARS",
+        "total": 180000,
+        "items": [
+          {
+            "concepto": "Fungicida + insumos resembrado 4FA",
+            "monto": 85000,
+            "sem": "rojo"
+          },
+          {
+            "concepto": "Inspección estructural Básquet Feijóo",
+            "monto": 45000,
+            "sem": "rojo"
+          },
+          {
+            "concepto": "Limpieza y revisión 7 paneles solares",
+            "monto": 32000,
+            "sem": "amarillo"
+          },
+          {
+            "concepto": "Reparación drenaje lateral 4FA",
+            "monto": 18000,
+            "sem": "amarillo"
+          }
+        ]
+      },
+      "sectores_autorizacion": [
+        {
+          "sector": "Villa Olímpica",
+          "accion": "Compra fungicida + insumos resembrado",
+          "monto": 85000,
+          "urgencia": "HOY"
+        },
+        {
+          "sector": "Poli Feijóo",
+          "accion": "Contratar empresa inspección estructural",
+          "monto": 45000,
+          "urgencia": "esta-sem"
+        }
+      ],
+      "kpis": [
+        {
+          "label": "InSAR Básquet",
+          "value": "0.85",
+          "value_prev": "0.70",
+          "unit": "mm",
+          "sub": "SUPERA umbral 0.8 mm",
+          "sem": "rojo"
+        },
+        {
+          "label": "NDVI 4FA",
+          "value": "0.31",
+          "value_prev": "0.38",
+          "unit": "",
+          "sub": "Cancha crítica",
+          "sem": "rojo"
+        },
+        {
+          "label": "NDVI Agro",
+          "value": "0.58",
+          "value_prev": "0.56",
+          "unit": "",
+          "sub": "Riego activo OK",
+          "sem": "amarillo"
+        },
+        {
+          "label": "Score Poli",
+          "value": "39",
+          "value_prev": "44",
+          "unit": "",
+          "sub": "Atención urgente",
+          "sem": "rojo"
+        }
+      ],
+      "acciones": [
+        "Poli Básquet: inspección fisuras + drenaje URGENTE (InSAR 0.85 mm)",
+        "4FA: intervención urgente — fungicida + drenaje esta semana",
+        "Agro: riego preventivo — monitorear NDVI campo norte"
+      ]
+    },
+    "banchero": {
+      "nombre": "Fernando Banchero",
+      "tipo": "ejecutivo",
+      "sectores": [
+        "estadio",
+        "agro",
+        "solar",
+        "canchero",
+        "sede",
+        "poli",
+        "piletas"
+      ],
+      "sort_by_score": true,
+      "nota_calibracion": "Datos de infraestructura en calibración · Actualización próxima semana",
+      "acciones": [
+        "Poli + 4FA: intervenciones urgentes esta semana",
+        "Sistema Solar: mantenimiento técnico + limpieza paneles degradados",
+        "Sede Anexo Norte + Piletas Techo: inspección térmica preventiva"
+      ],
+      "kpis": [
+        {
+          "label": "Sectores OK",
+          "value": "2",
+          "unit": "/7",
+          "sub": "Verde: piletas, estadio",
+          "sem": "verde"
+        },
+        {
+          "label": "Sectores Alerta",
+          "value": "3",
+          "unit": "/7",
+          "sub": "Amarillo: agro, solar, sede",
+          "sem": "amarillo"
+        },
+        {
+          "label": "Sectores Crit.",
+          "value": "2",
+          "unit": "/7",
+          "sub": "Rojo: canchero, poli",
+          "sem": "rojo"
+        },
+        {
+          "label": "Score Global",
+          "value": "70",
+          "unit": "",
+          "sub": "Promedio 7 sectores",
+          "sem": "amarillo"
+        }
+      ]
+    },
+    "pait": {
+      "nombre": "Sebastián Pait",
+      "tipo": "intendente",
+      "sectores": [
+        "canchero",
+        "agro",
+        "poli"
+      ],
+      "sort_by_score": true,
+      "resumen_ejecutivo": [
+        "4FA y Poli Básquet en estado crítico — intervención urgente requerida.",
+        "2FA y Área Agronómica en condiciones aptas para uso normal.",
+        "Poli Playón Norte: evaluar antes de actividades de alto impacto."
+      ],
+      "presupuesto_urgente": {
+        "moneda": "ARS",
+        "total": 130000,
+        "items": [
+          {
+            "concepto": "Fungicida + resembrado 4FA",
+            "monto": 85000,
+            "sem": "rojo"
+          },
+          {
+            "concepto": "Inspección estructural Básquet",
+            "monto": 45000,
+            "sem": "rojo"
+          }
+        ]
+      },
+      "sectores_autorizacion": [
+        {
+          "sector": "Villa Olímpica",
+          "accion": "Compra fungicida + resembrado",
+          "monto": 85000,
+          "urgencia": "HOY"
+        },
+        {
+          "sector": "Poli Feijóo",
+          "accion": "Inspección estructural Básquet",
+          "monto": 45000,
+          "urgencia": "esta-sem"
+        }
+      ],
+      "acciones": [
+        "4FA: NO APTA — hongo activo + drenaje roto + pasto ralo",
+        "Poli Básquet: evaluar antes de uso intensivo (InSAR 0.85 mm)",
+        "2FA y Campo Agro: estado óptimo — sin restricciones"
+      ],
+      "kpis": [
+        {
+          "label": "Canchas Aptas",
+          "value": "2",
+          "unit": "/4",
+          "sub": "2FA y campo OK",
+          "sem": "amarillo"
+        },
+        {
+          "label": "NDVI 4FA",
+          "value": "0.31",
+          "unit": "",
+          "sub": "NO APTA — crítica",
+          "sem": "rojo"
+        },
+        {
+          "label": "NDVI Agro",
+          "value": "0.58",
+          "unit": "",
+          "sub": "Uso normal",
+          "sem": "amarillo"
+        },
+        {
+          "label": "InSAR Básquet",
+          "value": "0.85",
+          "unit": "mm",
+          "sub": "Evaluar antes de uso",
+          "sem": "rojo"
+        }
+      ]
+    },
+    "berlanga": {
+      "nombre": "Fabián Berlanga",
+      "tipo": "ejecutivo",
+      "sectores": [
+        "estadio",
+        "agro",
+        "solar",
+        "canchero",
+        "sede",
+        "poli",
+        "piletas"
+      ],
+      "sort_by_score": true,
+      "acciones": [
+        "Poli + Canchero: sectores críticos — intervención esta semana",
+        "Solar: eficiencia por debajo de objetivo — revisión técnica",
+        "Piletas: estado óptimo — mantener protocolo de calidad"
+      ],
+      "kpis": [
+        {
+          "label": "Score Global",
+          "value": "70",
+          "unit": "",
+          "sub": "Predio completo",
+          "sem": "amarillo"
+        },
+        {
+          "label": "Alertas Rojas",
+          "value": "2",
+          "unit": "",
+          "sub": "Poli + Villa Olímpica",
+          "sem": "rojo"
+        },
+        {
+          "label": "Efic. Solar",
+          "value": "71",
+          "unit": "%",
+          "sub": "Objetivo: ≥85%",
+          "sem": "amarillo"
+        },
+        {
+          "label": "Piletas",
+          "value": "91",
+          "unit": "",
+          "sub": "Calidad agua excelente",
+          "sem": "verde"
+        }
+      ]
+    },
+    "nelson": {
+      "nombre": "Nelson Pugliese",
+      "tipo": "ejecutivo",
+      "sectores": [
+        "estadio",
+        "agro",
+        "solar",
+        "canchero",
+        "sede",
+        "poli",
+        "piletas"
+      ],
+      "sort_by_score": true,
+      "acciones": [
+        "Poli + Villa Olímpica: acciones estructurales urgentes esta semana",
+        "Sistema Solar: 3 paneles en falla — pérdida 4.2 kWp activa",
+        "Sede + Piletas: monitoreo térmico continuo — sin acción urgente"
+      ],
+      "kpis": [
+        {
+          "label": "Score Global",
+          "value": "70",
+          "unit": "",
+          "sub": "Promedio 7 sectores",
+          "sem": "amarillo"
+        },
+        {
+          "label": "Alertas Activas",
+          "value": "4",
+          "unit": "",
+          "sub": "2 rojas · 2 amarillas",
+          "sem": "rojo"
+        },
+        {
+          "label": "Sectores",
+          "value": "7",
+          "unit": "",
+          "sub": "100% con cobertura",
+          "sem": "verde"
+        },
+        {
+          "label": "Solar kWp",
+          "value": "18.4",
+          "unit": "kWp",
+          "sub": "Pérdida activa: 4.2 kWp",
+          "sem": "amarillo"
+        }
+      ]
+    },
+    "aveleyra": {
+      "nombre": "Alberto Aveleyra",
+      "tipo": "ejecutivo",
+      "sectores": [
+        "estadio",
+        "agro",
+        "solar",
+        "canchero",
+        "sede",
+        "poli",
+        "piletas"
+      ],
+      "sort_by_score": true,
+      "acciones": [
+        "Poli + Canchero: intervenciones urgentes — impacto directo en operación",
+        "Solar: revisar paneles en falla esta semana — pérdida económica activa",
+        "80% de problemas identificados en etapa temprana — detección anticipada"
+      ],
+      "kpis": [
+        {
+          "label": "Score Predio",
+          "value": "70",
+          "unit": "",
+          "sub": "Global ponderado",
+          "sem": "amarillo"
+        },
+        {
+          "label": "Score Piletas",
+          "value": "91",
+          "unit": "",
+          "sub": "Sin acción inmediata",
+          "sem": "verde"
+        },
+        {
+          "label": "Efic. Solar",
+          "value": "71",
+          "unit": "%",
+          "sub": "Pérdida: 4.2 kWp/sem",
+          "sem": "amarillo"
+        },
+        {
+          "label": "Alertas Estruc.",
+          "value": "1",
+          "unit": "",
+          "sub": "InSAR crítico — poli",
+          "sem": "rojo"
+        }
+      ]
+    },
+    "admin": {
+      "nombre": "Administración General",
+      "tipo": "ejecutivo",
+      "sectores": [
+        "estadio",
+        "agro",
+        "solar",
+        "canchero",
+        "sede",
+        "poli",
+        "piletas"
+      ],
+      "sort_by_score": true,
+      "acciones": [
+        "Poli Básquet + 4FA: intervenciones urgentes esta semana",
+        "Sistema Solar: mantenimiento técnico + limpieza paneles degradados",
+        "Sede Anexo Norte + Piletas Techo: inspección térmica preventiva"
+      ],
+      "kpis": [
+        {
+          "label": "Sectores OK",
+          "value": "2",
+          "unit": "/7",
+          "sub": "Verde: piletas, estadio",
+          "sem": "verde"
+        },
+        {
+          "label": "Sectores Alerta",
+          "value": "3",
+          "unit": "/7",
+          "sub": "Amarillo: agro, solar, sede",
+          "sem": "amarillo"
+        },
+        {
+          "label": "Sectores Crit.",
+          "value": "2",
+          "unit": "/7",
+          "sub": "Rojo: canchero, poli",
+          "sem": "rojo"
+        },
+        {
+          "label": "Score Global",
+          "value": "70",
+          "unit": "",
+          "sub": "Promedio 7 sectores",
+          "sem": "amarillo"
+        }
+      ]
+    }
+  },
+  "eventos_estadio": [],
+  "mantenimiento": {
+    "items": [
+      {
+        "id": "paneles_solares",
+        "label": "Inspección paneles solares",
+        "frecuencia_dias": 30,
+        "base_fecha": "2026-05-22"
+      },
+      {
+        "id": "drenajes",
+        "label": "Inspección drenajes",
+        "frecuencia_dias": 60,
+        "base_fecha": "2026-05-22"
+      },
+      {
+        "id": "inspeccion_poli",
+        "label": "Insp. estructural Poli Feijóo",
+        "frecuencia_dias": 90,
+        "base_fecha": "2026-05-22"
+      },
+      {
+        "id": "limpieza_piletas",
+        "label": "Limpieza piletas",
+        "frecuencia_dias": 15,
+        "base_fecha": "2026-05-22"
+      },
+      {
+        "id": "revision_riego",
+        "label": "Revisión sistema de riego",
+        "frecuencia_dias": 45,
+        "base_fecha": "2026-05-22"
+      }
+    ]
+  },
+  "shadow_maps": {
+    "amalfitani": {
+      "generado_en": "2026-05-20T12:52:39Z",
+      "label": "Estadio J. Amalfitani — Cancha Principal",
+      "imagenes_analizadas": 23,
+      "periodo_analisis": "2024-05-20 / 2026-05-20",
+      "resolucion_m": 10,
+      "zonas_total": 221,
+      "sombra_permanente_px": 20,
+      "sombra_parcial_px": 40,
+      "exposicion_plena_px": 161,
+      "sombra_permanente_pct": 9,
+      "sombra_parcial_pct": 18.1,
+      "png_url": "https://github.com/protocolfaro/faroprotocol/blob/main/velez/heatmaps/heatmap_amalfitani_shadow.png",
+      "calibracion_riego": {
+        "sombra_permanente": {
+          "et0_factor": 0.7,
+          "riesgo_hongos": "alto",
+          "accion": "Reducir riego 30% · aplicar fungicida preventivo semanal"
+        },
+        "sombra_parcial": {
+          "et0_factor": 0.85,
+          "riesgo_hongos": "medio",
+          "accion": "Reducir riego 15% · monitorear humedad foliar"
+        },
+        "exposicion_plena": {
+          "et0_factor": 1,
+          "riesgo_hongos": "bajo",
+          "accion": "Riego estándar según ET0 diario"
+        }
+      }
+    },
+    "1fp": {
+      "generado_en": "2026-05-20T12:52:39Z",
+      "label": "Cancha 1FP — Primer Equipo",
+      "imagenes_analizadas": 23,
+      "periodo_analisis": "2024-05-20 / 2026-05-20",
+      "resolucion_m": 10,
+      "zonas_total": 165,
+      "sombra_permanente_px": 15,
+      "sombra_parcial_px": 42,
+      "exposicion_plena_px": 108,
+      "sombra_permanente_pct": 9.1,
+      "sombra_parcial_pct": 25.5,
+      "png_url": "https://github.com/protocolfaro/faroprotocol/blob/main/velez/heatmaps/heatmap_1fp_shadow.png",
+      "calibracion_riego": {
+        "sombra_permanente": {
+          "et0_factor": 0.7,
+          "riesgo_hongos": "alto",
+          "accion": "Reducir riego 30% · aplicar fungicida preventivo semanal"
+        },
+        "sombra_parcial": {
+          "et0_factor": 0.85,
+          "riesgo_hongos": "medio",
+          "accion": "Reducir riego 15% · monitorear humedad foliar"
+        },
+        "exposicion_plena": {
+          "et0_factor": 1,
+          "riesgo_hongos": "bajo",
+          "accion": "Riego estándar según ET0 diario"
+        }
+      }
+    },
+    "2fp": {
+      "generado_en": "2026-05-20T12:52:39Z",
+      "label": "Cancha 2FP — Primer Equipo",
+      "imagenes_analizadas": 23,
+      "periodo_analisis": "2024-05-20 / 2026-05-20",
+      "resolucion_m": 10,
+      "zonas_total": 165,
+      "sombra_permanente_px": 11,
+      "sombra_parcial_px": 49,
+      "exposicion_plena_px": 105,
+      "sombra_permanente_pct": 6.7,
+      "sombra_parcial_pct": 29.7,
+      "png_url": "https://github.com/protocolfaro/faroprotocol/blob/main/velez/heatmaps/heatmap_2fp_shadow.png",
+      "calibracion_riego": {
+        "sombra_permanente": {
+          "et0_factor": 0.7,
+          "riesgo_hongos": "alto",
+          "accion": "Reducir riego 30% · aplicar fungicida preventivo semanal"
+        },
+        "sombra_parcial": {
+          "et0_factor": 0.85,
+          "riesgo_hongos": "medio",
+          "accion": "Reducir riego 15% · monitorear humedad foliar"
+        },
+        "exposicion_plena": {
+          "et0_factor": 1,
+          "riesgo_hongos": "bajo",
+          "accion": "Riego estándar según ET0 diario"
+        }
+      }
+    }
+  },
+  "_assembled_at": "2026-12-25T12:03:05Z",
+  "historial_meta": {
+    "semana": "2026-12-25",
+    "committed_at": "2026-12-26T11:34:26Z",
+    "fuente": "Faro Protocol · Railway auto-commit"
+  }
+}
